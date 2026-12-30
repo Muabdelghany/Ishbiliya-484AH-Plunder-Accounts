@@ -1,5 +1,7 @@
 # رواية نهب إشبيلية سنة ٤٨٤هـ
 
+[مستودع الدراسة الخاص على GitHub](https://github.com/Muabdelghany/Ishbiliya-484AH-Plunder-Accounts)
+
 للقراءة ابدأ بـ[الملخص](output/pdf/summary.pdf) ثم [الخريطة](output/pdf/map.pdf) و[الدراسة](output/pdf/study.pdf).
 
 لتحميل المشروع كاملًا استخدم Git LFS ثم شغّل `git lfs pull` داخل المستودع لتنزيل [ملف الأنوار](sources/studies/anwar.pdf). يحتفظ صاحب المشروع بالإصدارات السابقة محليًا في مجلد الأرشيف، لذا تقتصر روابط الأرشيف على النسخة المحلية.
@@ -60,7 +62,7 @@ pdftoppm -png -scale-to 3112 -f 1 -l 1 -singlefile output/pdf/map.pdf output/map
 
 - [المحادثة الأولى للقراءة](conversations/chat1-reader.html) و[نسختها الملوّنة](conversations/chat1-reader.pdf)، و[المحادثة الثانية للقراءة](conversations/chat2-reader.html) و[نسختها الملوّنة](conversations/chat2-reader.pdf). أُعيد تصميمها محليًّا من السجل، ويقود الرابط في الأعلى إلى واجهة المشاركة الأصلية.
 - [مخرجات الإصدار الأول المسترجعة](archive/v1/) و[نسخة الإصدار الثاني قبل التعديل](archive/v2/). المواد السابقة محفوظة للتأريخ فقط، وقد تختلف المحادثات والمراجع فيها عن النسخة المعتمدة. الأرشيف ليس نسخة كاملة من مكتبة المصادر السابقة.
-- [مسوّدة الرسالة](output/message-to-ali.md) و[مرفقاتها الخمسة](output/attachments-ali.zip). لا تتضمن الحزمة ملفات الإصدارات السابقة.
+- [مرفقات الدراسة الخمسة](output/attachments-dr-ali.zip). لا تتضمن الحزمة ملفات الإصدارات السابقة.
 
 ## مراجعة ٢٫٢
 
@@ -68,7 +70,7 @@ pdftoppm -png -scale-to 3112 -f 1 -l 1 -singlefile output/pdf/map.pdf output/map
 
 ## مراجعة ٢٫٣
 
-في ذلك الإصدار كانت جداول المقابلة في ص ١٧–١٨ من الدراسة وص ٣ من الملخص. الشجرة المؤرخة في الإصدار الحالي في ص ٢٦ وفي [الوثيقة المستقلة](output/pdf/map.pdf). [رسالة الدكتور علي](output/message-to-ali.md) و[المرفقات المحدّثة](output/attachments-ali.zip) و[أرشيف الإصدار ٢٫٢](archive/v2.2/).
+في ذلك الإصدار كانت جداول المقابلة في ص ١٧–١٨ من الدراسة وص ٣ من الملخص. الشجرة المؤرخة في الإصدار الحالي في ص ٢٦ وفي [الوثيقة المستقلة](output/pdf/map.pdf). [المرفقات المحدّثة](output/attachments-dr-ali.zip) و[أرشيف الإصدار ٢٫٢](archive/v2.2/).
 
 ## مراجعة ٢٫٤
 
