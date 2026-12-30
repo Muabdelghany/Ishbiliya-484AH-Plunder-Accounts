@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head><script data-kh-first-bio>(function firstBio() {
+  const key = () => {
+    const match = /^\/(?:[a-z]{2,3}(?:-[a-z0-9]{2,8}){0,2}\/)?authors\/(\d{1,6})\/?$/i.exec(location.pathname)
+    return match && Number(match[1]) ? match[1].padStart(6,'0') : ''
+  }
+  function restore(link) {
+    if (!link?.matches?.('link[data-kh-bio-style]')) return
+    link.removeAttribute('data-kh-bio-style')
+    link.media='all'
+  }
+  if (key()) {
+    document.addEventListener('load',e=>restore(e.target),true)
+    document.addEventListener('DOMContentLoaded',()=>document.querySelectorAll('link[data-kh-bio-style]').forEach(link=>{if(link.sheet)restore(link)}),{once:true})
+  }
+  let frame
+  function show() {
+    const id=key()
+    if (frame && (!frame.isConnected || frame.dataset.khBioPending!==id || !frame.parentElement?.matches('.author-page--loading'))) {
+      frame.remove()
+      frame=null
+    }
+    if (!id || frame) return
+    // The shell hides .seo-page until every client tool boots. Expose only a
+    // server-verified inline biography whose route and article IDs both match.
+    const current=document.querySelector('#app>.seo-page>article[data-server-author-profile]')
+    if (current && Number(current.dataset.serverAuthorProfile)===Number(id)) {
+      const inline=current.querySelector('iframe[data-siyar-first-document][srcdoc][src]')
+      if (inline?.getAttribute('src')==='/assets/siyar/embed.html?author='+id && inline.style.visibility!=='visible') {
+        inline.style.setProperty('visibility','visible','important')
+      }
+      return
+    }
+    if (!navigator.onLine) return
+    const host = document.querySelector('section.author-page.author-page--loading[aria-busy="true"]:empty')
+    if (!host) return
+    const first=document.createElement('iframe')
+    first.dataset.khBioPending=id
+    first.src='/assets/siyar/embed.html?author='+id
+    first.title=document.title
+    first.width='100%'
+    first.height=String(Math.max(360,Math.round(innerHeight*.76)))
+    first.setAttribute('frameborder','0')
+    frame=first
+    host.append(first)
+  }
+  new MutationObserver(show).observe(document.documentElement,{childList:true,subtree:true})
+  addEventListener('popstate',show)
+  show()
+})()</script>
+    <meta charset="UTF-8" />
+    <meta name="khizana-reader-book-routes" content="1" />
+    <meta name="khizana-reader-book-release" content="c0b0fd70ca3cbcc024e4bf33" />
+    <base href="/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#0b654f" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="الخِزانة" />
+    <title>المعجب في تلخيص أخبار المغرب — 11 | الخزانة</title>
+    
+    
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png" />
+    
+
+    
+    
+    <link rel="modulepreload" crossorigin href="/assets/page_controls-DxELTujd.js">
+    <link rel="modulepreload" crossorigin href="/assets/reader-shared-view-Dh-M271j.js">
+    <link rel="modulepreload" crossorigin href="/assets/index-nqlG5Aqh.js">
+    <link rel="modulepreload" crossorigin href="/assets/reader-shared-utils-DMXgZKSS.js">
+    <link rel="stylesheet" crossorigin href="/assets/page_controls-DF2uDppI.css">
+    <link rel="stylesheet" crossorigin href="/assets/index-B0eKtFh1.css">
+  <style id="seo-presentation">
+.seo-page{box-sizing:border-box;direction:rtl;max-width:1180px;margin:32px auto;padding:clamp(20px,4vw,48px);font-family:var(--font-ui,Tahoma),sans-serif;line-height:1.9;color:var(--ink-default,#292720);background:var(--surface-card,#fffdf8);border:1px solid var(--border-default,#e6e1d6);border-radius:24px}
+.seo-page h1{font-family:var(--font-serif-display,Tahoma),serif;font-size:clamp(26px,4vw,44px);line-height:1.5;margin:0 0 16px;text-wrap:balance}
+.seo-page p{max-width:75ch;margin:12px 0}.seo-page a{color:var(--brand-primary,#2f6f54);text-underline-offset:4px;overflow-wrap:anywhere}
+.seo-page nav{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0}.seo-page nav a{padding:8px 16px;border:1px solid var(--border-default,#e6e1d6);border-radius:12px;text-decoration:none}
+.seo-page ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px}.seo-page ul li{padding:16px;border:1px solid var(--border-default,#e6e1d6);border-radius:12px}.seo-page ol{padding-inline-start:24px}
+.seo-page--home>h1,.seo-page--home>p{text-align:center;margin-inline:auto}.seo-page--home>nav{justify-content:center}
+.reader-seo-fallback{display:none}
+.reader-bootstrap-preview__status{margin:16px auto;padding:8px 16px;max-width:1000px;font:16px/1.8 var(--font-ui,Tahoma),sans-serif;color:var(--ink-default,#292720);direction:rtl}
+.reader-bootstrap-preview .seo-page{margin-top:12px}
+.reader-bootstrap-preview .seo-page>section:not([aria-label="فهرس محتويات الكتاب"]){display:none}
+.reader-bootstrap-preview .seo-page>nav{display:none}
+.reader-bootstrap-loading{box-sizing:border-box;max-width:1000px;margin:80px auto 24px;min-height:65vh;padding:clamp(24px,5vw,64px);border:1px solid var(--border-default,#e6e1d6);border-radius:18px;background:var(--surface-card,#fffdf8);color:var(--ink-default,#292720);font:18px/1.8 var(--font-ui,Tahoma),sans-serif;text-align:center;direction:rtl}
+.reader-bootstrap-loading p{margin:0 0 32px}.reader-bootstrap-loading span{display:block;height:12px;margin:20px auto;border-radius:8px;background:var(--border-default,#e6e1d6);max-width:85%}.reader-bootstrap-loading span:first-of-type{max-width:40%}
+@media(max-width:600px){.seo-page{margin:12px;border-radius:16px}}
+.app-boot-pending #app:has(>.seo-page){position:relative;min-height:70vh}
+.app-boot-pending #app>.seo-page{visibility:hidden}
+@media (scripting: enabled){#app>.seo-page{visibility:hidden}}
+</style><meta name="description" content="المعجب في تلخيص أخبار المغرب — المؤلف: عبد الواحد المراكشي (ت 647 هـ). القسم: التاريخ. اقرأ الكتاب كاملًا وتصفح فهرس محتوياته في الخِزانة."><meta property="og:title" content="المعجب في تلخيص أخبار المغرب - عبد الواحد المراكشي | الخزانة"><meta property="og:description" content="المعجب في تلخيص أخبار المغرب — المؤلف: عبد الواحد المراكشي (ت 647 هـ). القسم: التاريخ. اقرأ الكتاب كاملًا وتصفح فهرس محتوياته في الخِزانة."><meta property="og:site_name" content="الخزانة"><meta property="og:type" content="book"><meta property="og:url" content="https://khzanah.com/books/8559"><meta name="twitter:title" content="المعجب في تلخيص أخبار المغرب - عبد الواحد المراكشي | الخزانة"><meta name="twitter:description" content="المعجب في تلخيص أخبار المغرب — المؤلف: عبد الواحد المراكشي (ت 647 هـ). القسم: التاريخ. اقرأ الكتاب كاملًا وتصفح فهرس محتوياته في الخِزانة."><meta property="og:image" content="https://khzanah.com/brand-logo-color.webp"><meta property="og:image:alt" content="شعار الخزانة"><meta name="twitter:card" content="summary"><meta name="twitter:image" content="https://khzanah.com/brand-logo-color.webp"><meta name="twitter:image:alt" content="شعار الخزانة"><link rel="canonical" href="https://khzanah.com/books/8559/text/ar/11"><meta name="robots" content="index,follow"><style data-kh-public-text-display>.reader-bootstrap-loading{display:none!important}.reader-seo-fallback{display:block!important}.app-boot-pending #app>.seo-page{visibility:visible}</style><link rel="stylesheet" href="/assets/header-and-siyar-direction.97c18a90efa9e531.css"><style data-siyar-client-route-style>@media(max-width:560px){.person-page .person-books [data-author-works-title]{font-size:.82rem;padding-inline:.28em}.person-page .person-books .author-works-tools>.book-material-filter{padding-inline:0 .55rem!important;font-size:.68rem}}.person-page .person-books [data-author-works-count]{position:absolute!important;inline-size:1px!important;block-size:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip-path:inset(50%);white-space:nowrap;border:0!important}.person-page .person-books h2>.author-works-tools{display:contents}.person-page .person-books .author-works-tools>.book-material-filter,.person-page .person-books .author-works-tools>.collection-download{margin:0!important;grid-row:1}.person-page .person-books .author-works-tools>.book-material-filter{grid-column:1;justify-self:start;min-inline-size:0!important;max-inline-size:100%;font-size:clamp(.7rem,2.8vw,.95rem)}.person-page .person-books .author-works-tools>.collection-download{grid-column:3;justify-self:end}html:root body .person-page .person-books h2:has(>.author-works-heading){display:grid!important;grid-template-columns:minmax(0,1fr) max-content minmax(0,1fr);align-items:center;gap:clamp(.25rem,1vw,.65rem)}.person-page .person-books h2>.author-works-heading{display:flex;justify-content:center;grid-column:2;grid-row:1;min-inline-size:0}.person-page .person-books [data-author-works-title]{display:inline-block;max-inline-size:100%;padding:.22em .65em;border:1px solid var(--siyar-line,#ae853e);border-radius:.62em;background:var(--siyar-edge,#dcc592);color:#291d0c;text-align:center}.person-page .person-books .author-book-list{box-sizing:border-box;padding:.375rem}html:root body .person-page:has(iframe[data-siyar-first-paint])>.person-hero{display:contents!important}html:root body .person-page:has(iframe[data-siyar-first-paint])>.person-hero>.person-hero__aside:not(:has(button:not([hidden]),a[href])){display:none!important}html:root body :is(.app-main__inner,.page-content):has(.person-page iframe[data-siyar-first-paint]){padding-block-start:0!important}html:root body .person-page:has(iframe[data-siyar-first-paint]){margin-block-start:0!important;padding-block-start:0!important}html:root body .person-page__body:has(>iframe[data-siyar-first-paint]){margin-block-start:0!important;padding-block-start:0!important}html:root body .person-page__body:has(>iframe[data-siyar-first-paint])>iframe[data-siyar-first-paint]{margin-block-start:1lh!important}.siyar-theme-profile>.person-page__body:has(>iframe[data-siyar-first-paint]){position:relative}.siyar-theme-profile>.person-page__body>.siyar-early-share{position:absolute!important;inset:calc(var(--siyar-profile-card-offset,0px) + .75rem) auto auto .75rem!important;transform:none!important;z-index:2;margin:0}.siyar-theme-profile>.person-page__body:not([data-siyar-share-positioned])>.siyar-early-share{visibility:hidden}html[data-app-theme] .person-page{--siyar-card:#fffaf0;--siyar-ink:#2d3526;--siyar-line:#ae853e;--siyar-edge:#dcc592;--siyar-book-surface:#f1e7ce}
+html[data-app-theme] .person-page .person-books{--siyar-works-surface:#fffaf0;--siyar-works-ink:#2d3526;--siyar-works-border:#ae853e;--siyar-works-outline:#dcc592;--siyar-works-chip:#e9dfc5}
+html[data-app-theme="dark"] .person-page{--siyar-card:#142620;--siyar-ink:#fff0c7;--siyar-line:#b99243;--siyar-edge:#e3c679;--siyar-book-surface:#253128}
+html[data-app-theme="dark"] .person-page .person-books{--siyar-works-surface:#142620;--siyar-works-ink:#fff0c7;--siyar-works-border:#b99243;--siyar-works-outline:#e3c679;--siyar-works-chip:#253128}
+.person-page:has(iframe[data-siyar-first-document]),.siyar-embedded-ready .person-page__body{position:relative}
+.person-page:has(iframe[data-siyar-first-document])>.person-hero>.person-hero__aside,.siyar-embedded-ready .siyar-embedded-actions{position:absolute;inset-block-start:1rem;inset-inline-start:auto;inset-inline-end:1rem;z-index:2;margin:0;display:flex;flex-direction:column;gap:.35rem;align-items:center;justify-content:flex-start}
+.person-page:has(iframe[data-siyar-first-document])>.person-hero>.person-hero__aside>.person-hero__actions,.siyar-embedded-ready .siyar-embedded-actions :is(.person-share,.person-edit){position:static;inset:auto;margin:0}
+.person-page:has(iframe[data-siyar-first-document])>.person-hero>.person-hero__aside>.person-hero__actions{display:flex;flex-direction:column;gap:.35rem}
+.siyar-embedded-ready .siyar-embedded-portrait{inset-inline-end:4.35rem;inset-block-start:1rem}
+.person-page:has(iframe[data-siyar-first-document])>.person-hero>.person-hero__aside>.person-hero__portrait{position:absolute;inset-inline-end:3.35rem;inset-block-start:0;width:4.5rem;margin:0}
+.person-page:has(iframe[data-siyar-first-document]) .person-books,.siyar-embedded-ready .person-page__body>.siyar-author-books{background:var(--siyar-card,#fffaf0);color:var(--siyar-ink,#2d3526);border:1px solid var(--siyar-line,#ae853e);outline:1px solid var(--siyar-edge,#dcc592);outline-offset:-5px;border-radius:1.25rem}
+.person-page:has(iframe[data-siyar-first-document]) .person-books h2,.siyar-embedded-ready .siyar-author-books h2{color:var(--siyar-ink,#2d3526)}
+@media(prefers-color-scheme:dark){.person-page{--siyar-card:#142620;--siyar-ink:#fff0c7;--siyar-line:#b99243;--siyar-edge:#e3c679}}
+
+.person-page:has(iframe[data-siyar-first-document])>.person-hero>.person-hero__aside,.siyar-embedded-ready .siyar-embedded-actions{inset-block-start:calc(var(--siyar-profile-card-offset,0px) + 1rem)}
+.person-page .siyar-early-share{inset-block-start:calc(var(--siyar-profile-card-offset,0px) + 1rem)}
+:is(.person-page .person-page__body, .native-siyar-profile--ready) .person-books {
+  --siyar-works-surface: #fffaf0;
+  --siyar-works-ink: #2d3526;
+  --siyar-works-border: #ae853e;
+  --siyar-works-outline: #dcc592;
+  --siyar-works-chip: #e9dfc5;
+  background-color: var(--siyar-works-surface) !important;
+  color: var(--siyar-works-ink);
+  border-color: var(--siyar-works-border) !important;
+  outline: 1px solid var(--siyar-works-outline);
+  outline-offset: -5px;
+}
+@media (prefers-color-scheme: dark) {
+  :is(.person-page .person-page__body, .native-siyar-profile--ready) .person-books {
+    --siyar-works-surface: #142620;
+    --siyar-works-ink: #fff0c7;
+    --siyar-works-border: #b99243;
+    --siyar-works-outline: #e3c679;
+    --siyar-works-chip: #253128;
+  }
+}
+:is(.person-page .person-page__body, .native-siyar-profile--ready) .person-books :is(.library-card, .home-new-card) {
+  background-color: var(--siyar-works-surface) !important;
+}
+:is(.person-page .person-page__body, .native-siyar-profile--ready) .person-books :is(h2, .library-card__body, .library-card__body a, .home-new-card__body, .home-new-card__body a, .siyar-book-subject) {
+  color: var(--siyar-works-ink);
+}
+:is(.person-page .person-page__body, .native-siyar-profile--ready) .person-books :is(.person-work, .book-material-filter, .author-books__order, .collection-download) {
+  background-color: var(--siyar-works-chip);
+  color: var(--siyar-works-ink);
+  border-color: var(--siyar-works-border);
+}
+:is(.person-page .person-page__body, .native-siyar-profile--ready) .person-books .person-work a {
+  color: inherit;
+}
+.person-page .person-books>h2{--siyar-works-tool-height:2rem} .person-page .person-books [data-author-works-title], .person-page .person-books .author-works-tools>:is(.book-material-filter,.collection-download){  box-sizing:border-box;block-size:var(--siyar-works-tool-height)!important;  min-block-size:0!important;padding-block:0!important } .person-page .person-books [data-author-works-title]{display:inline-grid;align-items:center} @media(max-width:560px){.person-page .person-books>h2{--siyar-works-tool-height:1.75rem}}.person-page .person-books [data-author-works-title]{block-size:calc(var(--siyar-works-tool-height) + 6px)!important;font-weight:700}.person-page .person-books .author-works-tools>.collection-download{inline-size:var(--siyar-works-tool-height)!important;min-inline-size:0!important;padding-inline:0!important}.person-page .person-books .author-works-tools>.collection-download svg{inline-size:1rem;block-size:1rem}
+.person-page .person-books .author-works-tools>.book-material-filter{justify-self:start;inline-size:min(100%,8rem);margin-inline:0!important}
+.person-page .person-books .author-works-tools:dir(ltr)>.book-material-filter{grid-column:3;justify-self:end}
+.person-page .person-books .author-works-tools:dir(ltr)>.collection-download{grid-column:1;justify-self:start}
+html[data-app-theme] .person-page .person-books{--siyar-works-surface:var(--siyar-card)}
+.person-page .person-books [data-author-works-title]{background-image:linear-gradient(105deg,transparent 35%,rgb(255 255 255 / .55) 50%,transparent 65%);background-size:240% 100%;background-repeat:no-repeat;animation:siyar-works-shine 2.8s ease-in-out infinite}
+@keyframes siyar-works-shine{0%,16%{background-position:130% 0}70%,100%{background-position:-100% 0}}
+@media(prefers-reduced-motion:reduce){.person-page .person-books [data-author-works-title]{animation:none;background-image:none}}
+
+@media(max-width:560px){
+html:root body .person-page>.person-page__body:has(>iframe[data-siyar-first-paint])>.siyar-early-share{
+ position:absolute!important;inset:var(--siyar-profile-share-center) auto auto .75rem!important;
+ transform:translateY(-50%)!important;inline-size:2rem;min-inline-size:0;block-size:2rem;
+ min-block-size:0;padding:0;border-radius:.65rem;
+}
+html:root body .person-page>.person-page__body:has(>iframe[data-siyar-first-paint]):not([data-siyar-share-centered])>.siyar-early-share{
+ visibility:hidden!important;
+}
+.person-page .person-books .author-works-tools>.book-material-filter{
+ inline-size:min(100%,6rem)!important;padding-inline:0 .3rem!important;
+ font-size:clamp(.6rem,2.8vw,.72rem);
+}
+}
+html:root[dir=ltr] body .person-page>.person-page__body:has(>iframe[data-siyar-first-paint])>.siyar-early-share{left:auto!important;right:max(.75rem,calc(var(--siyar-profile-card-right,var(--siyar-profile-card-left,0px)) + .45rem))!important;}html:root[dir=ltr] body .person-page>.person-page__body:has(>iframe[data-siyar-first-document]):not([data-siyar-share-ltr-ready])>.siyar-early-share{visibility:hidden!important}
+.person-page>.person-page__body:has(>iframe[data-siyar-first-paint])>.siyar-early-share{
+ display:none!important
+}
+.siyar-theme-profile[aria-busy=true]>.person-page__body>.siyar-early-share{visibility:hidden!important}.siyar-theme-profile>.person-page__body{display:grid;grid-template-columns:minmax(0,1fr);align-items:start}.siyar-theme-profile>.person-page__body>iframe[data-siyar-first-paint]{order:-2;grid-column:1/-1}.siyar-theme-profile>.person-page__body>.person-books{order:2;grid-column:1/-1}html[dir=ltr] .siyar-theme-profile>.person-page__body:not([data-siyar-share-ltr-ready])>.siyar-early-share{visibility:hidden!important}html[dir=ltr] .siyar-theme-profile>.person-page__body[data-siyar-share-ltr-ready]>.siyar-early-share{left:auto!important;right:max(.75rem,calc(var(--siyar-profile-card-right) + .45rem))!important}</style></head>
+  <body>
+    <div id="app"><div class="reader-bootstrap-loading" role="status" aria-live="polite"><p>جارٍ فتح الكتاب…</p><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span></div><div class="reader-seo-fallback"><main id="main-content" class="seo-page"><article dir="auto"><h1 lang="ar">المعجب في تلخيص أخبار المغرب — 11 | الخزانة</h1><p>عبد الواحد المراكشي</p><nav><a href="/books/8559?pageIndex=109">فتح الكتاب</a> · <a href="/books/8559/text/ar">فهرس النص</a> · <a rel="prev" href="/books/8559/text/ar/10">السابق</a> · <a rel="next" href="/books/8559/text/ar/12">التالي</a></nav><div lang="ar" dir="auto"><p style="white-space:pre-wrap">نكبة بني عباد
+ورجع أمير المسلمين إلى مراكش وفي نفسه من أمر الجزيرة المُقِيم المُقعِد؛ فبلغني أنه قال لبعض ثقاته من وجوه أصحابه: كنت أظن أني قد ملكت شيئًا، فلما رأيت تلك البلاد، صغرت في عيني مملكتي؛ فكيف الحيلة في تحصيلها؟ فاتفق رأيه ورأي أصحابه على أن يراسلوا المعتمد يستأذنونه في رجال من صلحاء أصحابهم رغبوا في الرباط بالأندلس ومجاهدة العدو والكون ببعض الحصون المصاقبة١ للروم إلى أن يموتوا؛ ففعلوا، وكتبوا إلى المعتمد بذلك، فأذن لهم، بعد أن وافقه على ذلك ابن الأفطس المتوكل صاحب الثغور, وإنما أراد يوسف وأصحابه بذلك أن يكون قوم من شيعتهم مبثوثين بالجزيرة في بلادها، فإذا كان أمر من قيام بدعوتهم أو إظهار لمملكتهم وجدوا في كل بلد لهم أعوانًا.
+وقد كانت قلوب أهل الأندلس -كما ذكرنا- قد أُشْرِبت٢ حب يوسف وأصحابه، فجهز يوسف من خيار أصحابه رجالاً انتخبهم، وأمَّر عليهم رجلاً من قرابته يسمى بُلُجِّين، وأسر إليه ما أراده، فجاز بلجين المذكور، وقصد المعتمد من ملوك الجزيرة فقال له: أين تأمرني بالكون؟ فوجه معه المعتمد من أصحابه من ينزله ببعض الحصون التي اختارها لهم، فنزل حيث أنزلوه هو وأصحابه. وأقاموا هناك إلى أن ثارت الفتنة على المعتمد، وكان مبدؤها في شوال من سنة ٤٨٣ بأخذ جزيرة طريف المقابلة لطنجة من العدوة، دون مقدمة ظاهرة توجب ذلك، فتشعبت جموعه وأهواؤُها ملتئمة، وانتثرت بلاده وقلوب أهلها على محبته منتظمة.
+ولما أخذ المرابطون جزيرة طريف ونادوا فيها بدعوة أمير المسلمين، انتشر ذلك في الأندلس، وزحف القوم الذين قدمنا ذكرهم، الكائنون في الحصون، إلى قرطبة؛ فحاصروها وفيها عباد بن المعتمد الملقب بـ المأمون، وقد تقدم ذكره، وهو من أكبر ولده؛ فدخلوا البلد، وقتل عباد هذا بعد أن أبلى عذرًا، وأظهر في الدفاع عن نفسه جَلَدًا وصبرًا؛ ذلك في مستهل صفر الكائن في سنة ٤٨٤؛ فزادت الإحنة٣ والمحنة، واستمرت في غُلَوائها٤ الفتنة.
+وأجمعت على الثورة بحضرة إشبيلية طائفة، فأُعلم المعتمد بما اعتقدته الطائفة</p><p style="white-space:pre-wrap">١- صاقب المكان مصاقبةً وصقابًا: قاربه، ودنا منه، وواجهه.
+٢- أُشربت قلوبهم: أُشبعت.
+٣- الإحنة: الحقد والضغْن.
+٤- الغلواء: الغلو، وغلواء الشباب: أوله وحِدَّته.</p><p style="white-space:pre-wrap">المذكورة، وكشف له عن مرادها، وأثبت عنده سوء اعتقادها، وأغري بتمزيق أديمها١ وسفك دمها، وحض على هتك حريمها وكشف حرمها؛ فأبى له ذلك مجده الأثيل٢، ورأيه الأصيل، ومذهبه الجميل، وما حباه الله٣ به من حسن اليقين، وصحة العقل والدين؛ إلى أن أمكنتهم الغِرَّة٤ يوم الثلاثاء منتصف رجب من السنة المذكورة، فقاموا بجيش غير مستنصر، واسْتَنْسَرُوا بُغاثًا غير مُسْتَنْسَر٥؛ فبرز هو من قصره، سيفه بيده، وغلالته٦ تَرِفُّ٧ على جسده، لا دَرَقة٨ له ولا درع عليه؛ فلقي على باب من أبواب المدينة يسمى باب الفرج فارسًا من الداخلين مشهور النجدة شاكي السلاح، فرماه الفارس برمحٍ قصيرِ أنابيبِ القناة، طويلِ شفرة السنان؛ فالتوى الرمح بغلالته وخرج تحت إبطه، وعصمه الله منه، ودفعه بفضله عنه؛ وصب هو سيفه على عاتق الفارس فشقه إلى أضلاعه فخر صريًعا، وانهزمت تلك الجموع، ونزل المتسنِّمون٩ للأسوار عنها؛ وظن أهل إشبيلية أن الخناق قد تنفَّس.
+فلما كان عصر ذلك اليوم، عاودهم القوم، فظُهر على البلد من واديه، ويُئس من سكنى ناديه، وبلغ فيه الأمل حاسده وشانيه١٠، وشبت النار في شوانيه، فانقطع عندها الأمل والقول، وذهبت القوة من أيدي أهلها والحَوْل. وكان الذي ظهر عليها من جهة البر، رجل من أصحاب يوسف أمير المسلمين يعرف بحُدَير بن واسْنُو؛ ومن الوادي رجل يعرف بالقائد أبي حمامة مولى بني سُجُّوت؛ والتوت الحال أيامًا يسيرة، إلى أن ورد الأمير سِيرُ بن أبي بكر بن تاشفين -وهو ابن أخي أمير المسلمين- بعساكر متظاهرة، وحشود من الرعية وافرة، والناس في خلال هذه الأيام قد خامرهم الجزع١١، وخالط قلوبهم</p><p style="white-space:pre-wrap">١- الأديم: الجلد.
+٢- الأثيل: الأصيل.
+٣- حباه الله: اختصه.
+٤- الغرة: الغفلة في اليقظة.
+٥- استنسر: تشبه بالنسر. البغاث: طائر صغير أبغث اللون، أصغر من الرخم، بطيء الطيران. وفي المثل: &quot;إن البغاث في أرضنا يستنسر&quot; ومعناه: من جاورنا عز بنا.
+٦- الغلالة: ثوب رقيق يُلبس تحت الدثار.
+٧- ترف: تضطرب وتتحرك.
+٨- الدرقة: ترس من جلد ليس فيه خشب ولا عَقَب.
+٩- تسنَّم السور: علاه.
+١٠- الشانئ: المبغض.
+١١- خامرهم: خالطهم ومازجهم. الجزع: عدم الصبر على المصيبة.</p><p style="white-space:pre-wrap">الهلع١، يقطعون السبل سياحة، ويعبرون النهر سباحة، ويتولجون٢ مجاري الأقذار، ويترامون من شرفات الأسوار، حرصًا على الحياة. والموفون بالعهد، المقيمون على صريح الود، ثابتون؛ إلى أن كان يوم الأحد لإحدى وعشرين ليلة خلت من رجب من السنة المذكورة، وهذا يوم الكائنة العظمى، والطامة الكبرى٣، فيه حُمَّ٤ الأمر الواقع، واتسع الخَرْق٥ على الراقع، ودُخل البلد من واديه، وأصيب حاضره وباديه، بعد أن جد الفريقان في القتال، واجتهدت الفئتان في النزال، وظهر من دفاع المعتمد ﵀ وبأسه، وتراميه على الموت بنفسه، ما لا مزيد عليه، ولا تناهيَ لخَلْقٍ إليه، وفي ذلك يقول المعتمد بعد ما نزل بالعدوة أسيرًا حسيرًا٦: من مجزوء الكامل
+لما تماسكت الدموعْ ... وتَنَهْنَه القلب الصَّديعْ٧
+قالوا: الخضوع سياسةٌ ... فليبدُ منك لهم خضوعْ
+وألذ من طعم الخضو ... ع على فمي السم النَّقيعْ٨
+إن تستلب عنى الدُّنَا ... ملكي وتسلمني الجموعْ٩
+فالقلب بين ضلوعه ... لم تُسلم القلبَ الضلوعْ
+لم أُستلب شرف الطبا ... ع أيُسلب الشرفُ الرفيعْ
+قد رُمْتُ يوم نِزالهم ... ألا تُحصِّنني الدروعْ١٠
+وبرزت ليس سوى القميـ ... ـص عن الحشا شيء دَفُوعْ
+وبذلت نفسي كي تسيـ ... ـل إذا يسيل بها النَّجِيعْ١١
+أجلي تأخر، لم يكن ... بهواي ذلي والخشوعْ</p><p style="white-space:pre-wrap">١- الهلع: الجزع الشديد.
+٢- يتولجون: يدخلون.
+٣- الطامة الكبرى: القيامة، قال تعالى: ﴿فَإِذَا جَاءَتِ الطَّامَّةُ الْكُبْرَى، يَوْمَ يَتَذَكَّرُ الْإِنْسَانُ مَا سَعَى,﴾ [النازعات: ٣٤، ٣٥] . والطامة: الداهية تفوق ما سواها.
+٤- حُم الأمر: قُضي، وحم الشيء: دنا أو قرُب.
+٥- الخرق: الثقب في الثوب وغيره.
+٦- الحسير: من لا غطاء على رأسه، ومن الجنود: من لا درع له ولا مِغْفَر.
+٧- تنهنه فلان عن الشيء: كف وامتنع. الصديع: المشقوق.
+٨- السم النقيع: القاتل.
+٩- استلب الشيء: انتزعه قهرًا. أسلم فلانًا: خذله وأهمله وتركه لعدوه وغيره.
+١٠- رمتُ: أردتُ وابتغيتُ.
+١١- النجيع: دم الجوف.</p><p style="white-space:pre-wrap">ما سرت قَطُّ إلى القتا ... ل وكان من أملي الرجوعْ
+شِيَم الأُلى أنا منهمو ... والأصل تَتْبعه الفروعْ! ١
+فشُنت الغارة في البلد، ولم يترك البربر لأحد من أهلها سَبدًا ولا لَبَدًا٢، وانتهبت قصور المعتمد نهبًا قبيحًا، وأخذ هو قبضًا باليد، وجُبر على مخاطبة ابنيه: المعتد بالله، والراضي بالله، وكانا بمعقلين من معاقل الأندلس المشهورة، لو شاءا أن يمتنعا بهما لم يصل أحد إليهما، أحد الحصنين يسمى رُندَة، والآخر مارْتُلَة؛ فكتب إليهما ﵀، وكتبت السيدة الكبرى أمهما، مستعطفينِ مسترحمينِ، مُعلِمينِ أن دم الكل منهم مُسترهَن بثبوتهما. فأنفا من الذل، وأبيا وضع أيديهما في يد أحد من الناس بعد أبيهما. ثم عطفتهما عواطف الرحمة، ونظرا في حقوق أبويهما المقترنة بحق الله ﷿. فتمسك كل منهما بدينه، ونبذ دنياه، ونزلا عن الحصنين بعد عهود مبرمة، ومواثيق محكمة. فأما المعتد بالله فإن القائد الواصل إليه قبض عند نزوله على كل ما كان يملكه. وأما الراضي بالله فعند خروجه من قصره قُتل غِيلةً٣ وأخفي جسده.
+ورُحل بالمعتمد وآله، بعد استئصال جميع أحواله، ولم يصحب من ذلك كله بُلْغة٤ زاد؛ فركب السفين، وحل بالعدوة محل الدفين؛ فكان نزوله من العدوة بطنجة؛ فأقام بها أيامًا، ولقيه بها الحصري الشاعر٥، فجرى معه على سوء عادته من قبح الكُدْية٦ وإفراط الإلحاف٧، فرفع إليه أشعارًا قديمة قد كان مدحه بها، وأضاف إلى ذلك قصيدة استجدها عند وصوله إليه. ولم يكن عند المعتمد في ذلك اليوم مما زود به فيما بلغني أكثر من ستة وثلاثين مثقالًا، فطبع عليها وكتب معها بقطعة شعر يعتذر من قلتها -سقطت من حفظي- ووجه بها إليه. فلم يجاوبه عن القطعة، على سهولة الشعر على خاطره وخفته عليه. كان هذا الرجل -أعني الحصري- الأعمى-</p><p style="white-space:pre-wrap">١- الشيم: الطباع أو الخصال.
+٢- السبد: القليل من الشعر. اللبد: الصوف.
+يقال: ما له سبد ولا لبد: ما له قليل ولا كثير.
+٣- الغيلة: الاغتيال، وقتل غيلة: على غفلة منه.
+٤- البلغة: ما يكفي لسد الحاجة ولا يفضل عنها.
+٥- هو أبو الحسن، علي بن عبد الغني الفهري الحصري: شاعر من أهل القيروان. سكن الأندلس مدة، وتوفي في طنجة سنة ٤٨٨هـ/١٠٩٥م. &quot;الأعلام، الزركلي: ٣٠٠/٤&quot;.
+٦- الكدية: حرفة السائل المُلِحّ.
+٧- الإلحاف: يقال: ألحف السائل إلحافًا: ألحَّ بالمسألة.</p><p style="white-space:pre-wrap">أسرع الناس في الشعر خاطرًا، إلا أنه كان قليل الجيد منه؛ فحركه المعتمد على الله على الجواب بقطعة أولها: من مجزوء الرمل
+قُلْ لمن قد جمع العلم ... وما أحصى صوابَهْ
+كان في الصرة شعر ... فتنظَّرْنا جوابَهْ
+قد أثبناك فهلَّا ... جلب الشعر ثوابَهْ؟
+ولما اتصل بزعانفة١ الشعراء وملحفي أهل الكدية ما صنع المعتمد ﵀ مع الحصري، تعرضوا له بكل طريق، وقصدوه من كل فج عميق٢، فقال في ذلك ﵀: من الكامل
+شعراء طنجة كلهم والمغرب ... ذهبوا من الإغراب أبعد مذهبِ٣
+سألوا العسير من الأسير وإنه ... بسؤالهم لأحق فاعجبْ واعجبِ٤
+لولا الحياء وعزة لَخْمِية ... طَيَّ الحَشَا ساواهمُ في المطلبِ
+قد كان إن سُئل الندى يُجزل وإن ... نادى الصريخُ ببابه اركبْ يركبِ٥
+وله في هذا المعنى ﵀: من الرمل
+قُبح الدهر فماذا صنعا ... كلما أعطى نفيسًا نزعَا٦
+قد هوى ظلمًا بمن عادتُهُ ... أن ينادي كل من يهوَى لعَا! ٧
+مَنْ إذا الغيث هَمَى منهمرًا ... أخجلته كفه فانقطعَا٨
+مَنْ غَمامُ الجَوْد من راحته ... عصفتْ ريح به فانتشعَا٩
+مَنْ إذا قيل الخَنا صُمَّ وإن ... نطق العافون هَمْسًا سَمِعَا١٠</p><p style="white-space:pre-wrap">١- الزعانف: جمع الزعنفة: كل جماعة ليس أصلهم واحدًا، أو رديء كل شيء ورُذَالُه.
+٢- الفج: الطريق الواسع البعيد.
+٣- أغرب الشاعر: أتى بالغريب البعيد عن الفهم، وأغرب في الأمر: بالغ فيه.
+٤- العسير: الشديد، الصعب.
+٥- يُجزل: يُكثر. الصريخ: الاستغاثة، أو المستغيث، أو المغيث. وفي عجز البيت خلل عروضي.
+٦- النفيس: العظيم القيمة.
+٧- لعًا: لفظ معناه: الدعاء للعاثر بأن يرتفع من عثرته، يقال: لعًا لفلان، وفي الدعاء عليه بالتعس يقال: لا لعًا لك.
+٨- الغيث: المطر. همى: انصب ماؤه. انهمر المطر: انسكب بقوة.
+٩- الجود: المطر الغزير الذي لا مطر فوقه.
+١٠- الخنا: الفحش في الكلام, العافون: طالبو المعروف.</p><p style="white-space:pre-wrap">قل لمن يطمع في نائله ... قد أزال اليأس ذاك الطمعَا١
+راح لا يملك إلا دعوة ... جبر الله العُفاةَ الضُّيَّعَا!
+وأقام المعتمد بطنجة ﵀ أيامًا على الحال التي تقدم ذكرها، ثم انتقل إلى مدينة مِكْنَاسة٢، فأقام بها أشهرًا، إلى أن نفذ الأمر بتسييرهم إلى مدينة أغمات٣؛ فأقاموا بها إلى أن توفي المعتمد ﵀، ودفن بها فقبره معروف هناك. وكانت وفاته في شهور سنة ٨٧، وقيل: سنة ٨٨، فالله أعلم، وسنه يوم توفي إحدي وخمسون سنة.
+فمن أحسن ما مر بي مما رُثي به المعتمد على الله مقطوعة من شعر ابن اللبانة٤ أولها: من البسيط
+لكل شيء من الأشياء ميقاتُ ... وللمنى من مناياهن غاياتُ٥
+والدهر في صِبْغة الحرباء منغمسٌ ... ألوان حالاته فيها استحالاتُ٦
+ونحن من لُعَب الشَّطْرنج في يده ... وربما قُمرتْ بالبيدق الشاةُ٧
+فانفُضْ يديك من الدنيا وساكنها ... فالأرض قد أقفرت, والناس قد ماتُوا
+وقل لعالمها الأرضيِّ قد كتمتْ ... سريرة العالم العلوي أَغْماتُ
+طوت مظلتها، لا بل مذلتها ... من لم تزل فوقه للعز راياتُ
+من كان بين الندى والبأس، أنصُله ... هِنديَّة وعطاياه هُنيداتُ٨</p><p style="white-space:pre-wrap">١- النائل: العطاء.
+٢- مكناسة: مدينة في المغرب، في بلاد البربر، بينها وبين مراكش أربع عشرة مرحلة نحو الشرق، وقيل: مكناسة: حصن بالأندلس من أعمال ماردة. &quot;معجم البلدان، الحموي: ١٨١/٥&quot;.
+٣- أغمات: مدينة في المغرب، قرب مراكش، بينهما مسيرة يوم. فيها أصناف كثيرة من الفواكه والخيرات. وظل قبر المعتمد معروفًا فيها إلى أمد بعيد بعد وفاته. &quot;معجم البلدان، الحموي: ٢٢٥/١&quot;.
+٤- هو أبو بكر، محمد بن عيسى بن محمد اللخمي الداني، المعروف بابن اللبانة: أديب، شاعر، عارف بالأخبار. توفي بميورقة سنة ٥٠٧هـ/١١١٣م. &quot;معجم المؤلفين، كحالة: ١٠٨/١١&quot;.
+٥- الميقات: الموعد.
+٦- الحرباء: دويبة على شكل سام أبرص، مخططة الظهر، تستقبل الشمس نهارها، وتدور معها كيف دارت، وتتلون ألوانًا، ويُضرب بها المثل في الحزم والتلون. استحال الشيء: تحول، أو اعوجَّ بعد استواء.
+٧- قمر فلانًا قمْرًا: غلبه في لعب القمار. البيدق: من أدوات الشطرنج.
+٨- أنصله: سيوفه. هندية: مصنوعة في الهند، وهي أجود أنواع السيوف. هنيدات: جمع هنيدة: اسم للمائة من الإبل.</p><p style="white-space:pre-wrap">أنكرت إلا التواء للقيود به ... وكيف تنكر في الروضات حياتُ
+وقلت: هن ذؤاباتٌ فَلِمْ عُكست ... من رأسه نحو رجليه الذؤاباتُ١
+رأوه ليثًا فخافوا منه عادية ... عذرتهم فلعُدْوَى الليث عاداتُ٢
+وله قصيدة يرثيهم٣ بها، وهي كثيرة الجيد، أولها: من البسيط
+تبكي السماء بدمع رائحٍ غادى ... على البهاليل من أبناء عبَّادِ٤
+على الجبال التي هُدت قواعدها ... وكانت الأرض منهم ذات أوتادِ
+والرابيات عليها اليانعات ذوتْ ... أنوارها فغدت في خفض أوْهادِ٥
+عِرِّيسةٌ دخلتها النائبات على ... أساود لهم فيها وآسادِ٦
+وكعبةٌ كانت الآمال تعمرها ... فاليوم لا عاكف فيها ولا بادِ٧
+تلك الرماح رماح الخط ثقَّفَها ... خَطْب الزمان ثِقافًا غير معتادِ٨
+والبِيض بِيض الظُّبا فَلَّت مضاربها ... أيدي الردى وثنتها دون إغمادِ٩
+لما دنا الوقت لم تخلف له عِدَةٌ ... وكل شيء لميقات وميعادِ١٠
+كم من دراريِّ سعد قد هوت ووهت ... هناك من درر للمجد أفرادِ١١
+نُورٌ ونَوْرٌ فهذا بعد نعمته ... ذوى وذاك خبا من بعد إيقادِ١٢
+يا ضيف أقفر بيت المَكْرُمات فخذ ... في ضم رَحْلك واجمع فضْلة الزادِ</p><p style="white-space:pre-wrap">١- الذؤابات: جمع الذؤابة: شعر مقدم الرأس.
+٢- العادية: مؤنث العادي: العدو، أو الخيل المغيرة، وعوادي الدهر: نوائبه.
+٣- أي: يرثي بني عباد.
+٤- البهاليل: جمع البهلول: الشريف الجامع لصفات الخير.
+٥- اليانعات: الثمار الناضجة. الأوهاد: ما انخفض من الأرض، الواحدة: وَهْدة.
+٦- العريسة: الشجر الكثيف الملتف، يكون مأوى للأسد.
+٧- العاكف: المقيم، الملازم.
+٨- الخط: موضع في البحرين اشتهر بصناعة الرماح، فكانت تُنسب إليه. ثقَّفها: قوَّمها. الخطب: الأمر الشديد يكثر فيه التخاطب.
+٩- البيض: السيوف. الظبا: جمع الظُّبة: حد السيف. فلَّت: تثلَّمت. أغمد السيف إغمادًا: وضعه في غِمْده.
+١٠- العدة: الموعد.
+١١- هوت: سقطت. وهت: ضعفت.
+١٢- خبا: تلاشى, وخمد بريقه.</p><p style="white-space:pre-wrap">ويا مُؤمِّل واديهم ليسكنَه ... خف القطين وجف الزرع بالوادِي١
+ضلت سبيل الندى بابن السبيل فسرْ ... لغير قصد فما يهديك من هادِي
+وفيها يقول:
+نسيتُ إلا غداة النهر كونهمُ ... في المنشآت كأموات بألحادِ٢
+والناس قد ملئوا العِبْرين واعتبروا ... من لؤلؤ طافيات فوق أزبادِ٣
+حُطَّ القناع فلم تُستر مخدرة ... ومُزقت أوجه تمزيق أبرادِ٤
+تفرقوا جيرة من بعد ما نشئوا ... أهلًا بأهل وأولادًا بأولادِ
+حان الوداع فضجت كل صارخةٍ ... وصارخ من مُفدَّاة ومن فادِي
+سارت سفائنهم والنوْح يتبعها ... كأنها إبل يحدو بها الحادِي٥
+كم سال في الماء من دمع وكم حملت ... تلك القطائع من قِطْعات أكبادِ
+من لي بكم يا بني ماء السماء إذا ... ماء السماء أبى سُقْيًا حَشَا الصادِي٦
+وهي طويلة جدًّا، وهذا ما اخترت له منها.
+أبو بكر الداني*
+وابن اللبانة هذا هو أبو بكر محمد بن عيسى٧، من أهل مدينة دانية، وهي على ساحل البحر الرومي، كان يملكها مجاهد العامري وابنه علي الموفق على ما تقدم.
+ولابن اللبانة هذا أخ اسمه عبد العزيز، وكانا شاعرين، إلا أن عبد العزيز منهما لم يرض الشعر صناعة ولا اتخذه مكسبًا، وإنما كان من جملة التجار. وأما أبو بكر فرضيه بضاعة، وتخيره مكسبًا، وأكثر منه، وقصد به الملوك فأخذ جوائزهم، ونال</p><p style="white-space:pre-wrap">١- خف القطين: رحلوا، والقطين: السكان.
+٢- المنشآت: السفن. الألحاد: القبور.
+٣- العبران -مثنى العبر- من النهر: شاطئه وناحيته. الأزباد: جمع الزَّبَد: الرغوة.
+٤- القناع: ثوب تغطي به المرأة رأسها. المخدرة: المرأة المصونة في خِدْرها. الأبراد: الأثواب.
+٥- الحادي: سائق الإبل.
+٦- الصادي: الظمآن.
+* ترجمته في: شذرات الذهب: ٢٠/٤؛ كشف الظنون: ٩٩٣، ١٩٦٣؛ إيضاح المكنون: ٩٨/١، ٥٦٢/٢؛ هدية العارفين: ٨٣/٢؛ معجم المؤلفين: ١٠٨/١١؛ الأعلام: ٣٢٢/٦.
+٧- ... ابن محمد اللخمي الداني ...</p><p style="white-space:pre-wrap">أسنى الرتب عندهم. وشعره نبيل المأخذ، وهو فيه حسن المَهْيَع١، جمع بين سهولة الألفاظ ورشاقتها، وجودة المعاني ولطافتها؛ كان منقطعًا إلى المعتمد، معدودًا في جملة شعرائه؛ لم يفد عليه إلا آخر مدته؛ فلهذا قل شعره الذي يمدحه به.
+وكان ﵀ مع سهولة الشعر عليه وإكثاره منه، قليل المعرفة بعلله، لم يُجِدِ الخوض في علومه، وإنما كان يعتمد في أكثره على جودة طبعه وقوة قريحته؛ يدل على ذلك قوله في قصيدة له, سيرد ما أختاره منها في موضعه: من الكامل
+من كان ينفق من سواد كتابه ... فأنا الذي من نور قلبى أُنفقُ
+ولما خلع المعتمد على الله، وأخرج من إشبيلية، لم يزل أبو بكر هذا يتقلب في البلاد، إلى أن لحق بجزيرة مُيُرْقَةَ٢، وبها مبشر العامري المتلقب بـ الناصر؛ فحظي عنده وعلت حاله معه، وله فيه قصائد أجاد فيها ما شاء؛ فمنها قصيدة ركب فيها طريقة لم أسمع بها لمتقدم ولا متأخر، وذلك أنه جعلها من أولها إلى آخرها، صدر البيت غزل وعجزه مدح، وهذا لم أسمع به لأحد؛ وأول القصيدة: من الكامل
+وضحت وقد فضحت ضياء النِّير ... فكأنما التحفت ببشر مبشرِ٣
+وتبسمت عن جوهر فحسبته ... ما قلدتْه محامدي من جوهرِ
+وتكلمت فكأن طِيب حديثها ... مُتِّعتُ منه بطيب مسك أذْفَرِ٤
+هزت بنغْمة لفظها نفسي كما ... هُزت بذكراه أعالي المنبرِ
+أذنبت واستغفرتها فجرت على ... عاداته في المذنب المستغفرِ
+جادت علي بوصلها فكأنه ... جدوى يديه على المُقل المُقْتِرِ٥
+ولثَمْتُ فاها فاعتقدت بأنني ... من كفه سُوِّغْتُ لَثْم الخنصرِ٦
+سمحت بتعنيقى فقلت: صنيعةٌ ... سمحت علاه بها فلم تتعذرِ
+نَهْد كقسوة قلبه في معركٍ ... وحشًا كلين طباعه في محضَرِ
+ومعاطفٌ تحت الذوائب خلتُها ... تحت الخوافق ما له من سَمْهَرِي٧</p><p style="white-space:pre-wrap">١- المهيع: الطريق البين الواضح.
+٢- في معجم البلدان وغيره: &quot;ميورقة&quot;. وهي أكبر جزائر الأندلس في بحر الروم.
+٣- وضحت: ظهرت وبانت.
+٤- مسك أدفر: جيد إلى الغاية.
+٥- الجدوى: العطية. المقتر: الفقير المعدم.
+٦- الخنصر: الإصبع الصغرى.
+٧- المعاطف: جوانب الجسد. الذوائب: جمع الذؤابة: شعر مقدم الرأس. الخوافق: الأعلام=</p><p style="white-space:pre-wrap">حسُنت أمامي في خمار مثل ما ... حسُن الكَمِيُّ أمامه في مِغْفَرِ١
+وتوشحت فكأنه في جَوْشَن ... قد قام عنبره مقام العِثْيرِ٢
+غمزت ببعض قسيه من حاجب ... ورنَت ببعض سهامه من مَحْجِرِ٣
+أومت بمصقول اللحاظ فخلته ... يومي بمصقول الصفيحة مُشْهَرِ٤
+وضعت حشاياها فويق أرائكٍ ... وضع السروج على الجياد الضُّمَّرِ٥
+من رامة أو رومة، لا علم لي ... أأتت عن النعمان أم عن قيصرِ٦
+بنت الملوك فقل لكسرى فارس ... تعزى وإلا قل لتبع حميرِ٧
+عاديت فيها غُرَّ قومي فاغتدوا ... لا أرضهم أرضي ولا هم معشرِي٨
+وكذلك الدنيا عهدنا أهلها ... يتعافرون على الثريد الأعفرِ٩
+طافت علي بجمرة من خمرة ... فرأيت مِرِّيخا براحة مشترِي١٠
+فكأن أنملها سيوف مبشر ... وقد اكتست عَلَق النَّجيع الأحمرِ١١
+مَلِك أَزِرَّةُ بُرْدِهِ ضُمت على ... بأس الوصي, وعزْمة الإسكندرِ</p><p style="white-space:pre-wrap">= والرايات. السمهري: رمح منسوب إلى سَمْهَر، وهو رجل كان يصنع الرماح ويقومها.
+١- الخمار: ثوب تغطي به المرأة رأسها. الكمي: البطل التام السلاح. المغفر: زَرَد ينسج من الدروع على قدر الرأس، يُلبس تحت القلنسوة.
+٢- توشحت: لبست الوشاح. الجوشن: الدِّرْع، أو الصدر. العثير: الغُبار.
+٣- القسي: جمع القوس: آلة على هيئة هلال، ترمى بها السهام. رنت: أدامت النظر مع سكون طرْف. المحجر &quot;من العين&quot;: ما أحاط بها.
+٤- أومت: أومأت. الصفيحة: وجه كل شيء عريض، كوجه السيف أو اللوح أو الحجر. المشهر: المسلول.
+٥- الأرائك: جمع الأريكة: المقعد المنجد. السروج: جمع السَّرج: رحل الدابة. الجياد الضمر: المهزولة.
+٦- رامة: موضع في البادية. رومة: اسم مدينة في بلاد الروم, النعمان: هو النعمان بن المنذر ملك الحيرة. قيصر: أي: قيصر الروم.
+٧- تعزى: تنسب.
+٨- المعشر: أهل الرجل.
+٩- عافر الرجل غيره: صارعه محاولًا إلقاءَه في العَفَر، وعافر فلان في الشيء: عالجه ليصل منه إلى ما يريد. الثريد: ما يثرد من الخبز، أي: يفت ثم يبل بمرق.
+١٠- المريخ والمشتري: كوكبان في الفضاء.
+١١- العلق: الدم الغليظ أو الجامد، أو القطعة منه، قال تعالى: ﴿خَلَقَ الْإِنْسَانَ مِنْ عَلَقٍ﴾ [العلق: ٢] . النجيع: دم الجوف.</p><nav><a href="/books/8559?pageIndex=109">فتح الكتاب</a> · <a href="/books/8559/text/ar">فهرس النص</a> · <a rel="prev" href="/books/8559/text/ar/10">السابق</a> · <a rel="next" href="/books/8559/text/ar/12">التالي</a></nav></article></main></div><noscript><style>.reader-bootstrap-loading{display:none}.reader-seo-fallback{display:block}</style></noscript></div>
+  </body>
+</html>

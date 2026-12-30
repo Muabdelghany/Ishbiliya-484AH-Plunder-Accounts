@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head><script data-kh-first-bio>(function firstBio() {
+  const key = () => {
+    const match = /^\/(?:[a-z]{2,3}(?:-[a-z0-9]{2,8}){0,2}\/)?authors\/(\d{1,6})\/?$/i.exec(location.pathname)
+    return match && Number(match[1]) ? match[1].padStart(6,'0') : ''
+  }
+  function restore(link) {
+    if (!link?.matches?.('link[data-kh-bio-style]')) return
+    link.removeAttribute('data-kh-bio-style')
+    link.media='all'
+  }
+  if (key()) {
+    document.addEventListener('load',e=>restore(e.target),true)
+    document.addEventListener('DOMContentLoaded',()=>document.querySelectorAll('link[data-kh-bio-style]').forEach(link=>{if(link.sheet)restore(link)}),{once:true})
+  }
+  let frame
+  function show() {
+    const id=key()
+    if (frame && (!frame.isConnected || frame.dataset.khBioPending!==id || !frame.parentElement?.matches('.author-page--loading'))) {
+      frame.remove()
+      frame=null
+    }
+    if (!id || frame) return
+    // The shell hides .seo-page until every client tool boots. Expose only a
+    // server-verified inline biography whose route and article IDs both match.
+    const current=document.querySelector('#app>.seo-page>article[data-server-author-profile]')
+    if (current && Number(current.dataset.serverAuthorProfile)===Number(id)) {
+      const inline=current.querySelector('iframe[data-siyar-first-document][srcdoc][src]')
+      if (inline?.getAttribute('src')==='/assets/siyar/embed.html?author='+id && inline.style.visibility!=='visible') {
+        inline.style.setProperty('visibility','visible','important')
+      }
+      return
+    }
+    if (!navigator.onLine) return
+    const host = document.querySelector('section.author-page.author-page--loading[aria-busy="true"]:empty')
+    if (!host) return
+    const first=document.createElement('iframe')
+    first.dataset.khBioPending=id
+    first.src='/assets/siyar/embed.html?author='+id
+    first.title=document.title
+    first.width='100%'
+    first.height=String(Math.max(360,Math.round(innerHeight*.76)))
+    first.setAttribute('frameborder','0')
+    frame=first
+    host.append(first)
+  }
+  new MutationObserver(show).observe(document.documentElement,{childList:true,subtree:true})
+  addEventListener('popstate',show)
+  show()
+})()</script>
+    <meta charset="UTF-8" />
+    <meta name="khizana-reader-book-routes" content="1" />
+    <meta name="khizana-reader-book-release" content="c0b0fd70ca3cbcc024e4bf33" />
+    <base href="/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#0b654f" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="الخِزانة" />
+    <title>دولة الإسلام في الأندلس — 107 | الخزانة</title>
+    
+    
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png" />
+    
+
+    
+    
+    <link rel="modulepreload" crossorigin href="/assets/page_controls-DxELTujd.js">
+    <link rel="modulepreload" crossorigin href="/assets/reader-shared-view-Dh-M271j.js">
+    <link rel="modulepreload" crossorigin href="/assets/index-nqlG5Aqh.js">
+    <link rel="modulepreload" crossorigin href="/assets/reader-shared-utils-DMXgZKSS.js">
+    <link rel="stylesheet" crossorigin href="/assets/page_controls-DF2uDppI.css">
+    <link rel="stylesheet" crossorigin href="/assets/index-B0eKtFh1.css">
+  <style id="seo-presentation">
+.seo-page{box-sizing:border-box;direction:rtl;max-width:1180px;margin:32px auto;padding:clamp(20px,4vw,48px);font-family:var(--font-ui,Tahoma),sans-serif;line-height:1.9;color:var(--ink-default,#292720);background:var(--surface-card,#fffdf8);border:1px solid var(--border-default,#e6e1d6);border-radius:24px}
+.seo-page h1{font-family:var(--font-serif-display,Tahoma),serif;font-size:clamp(26px,4vw,44px);line-height:1.5;margin:0 0 16px;text-wrap:balance}
+.seo-page p{max-width:75ch;margin:12px 0}.seo-page a{color:var(--brand-primary,#2f6f54);text-underline-offset:4px;overflow-wrap:anywhere}
+.seo-page nav{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0}.seo-page nav a{padding:8px 16px;border:1px solid var(--border-default,#e6e1d6);border-radius:12px;text-decoration:none}
+.seo-page ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px}.seo-page ul li{padding:16px;border:1px solid var(--border-default,#e6e1d6);border-radius:12px}.seo-page ol{padding-inline-start:24px}
+.seo-page--home>h1,.seo-page--home>p{text-align:center;margin-inline:auto}.seo-page--home>nav{justify-content:center}
+.reader-seo-fallback{display:none}
+.reader-bootstrap-preview__status{margin:16px auto;padding:8px 16px;max-width:1000px;font:16px/1.8 var(--font-ui,Tahoma),sans-serif;color:var(--ink-default,#292720);direction:rtl}
+.reader-bootstrap-preview .seo-page{margin-top:12px}
+.reader-bootstrap-preview .seo-page>section:not([aria-label="فهرس محتويات الكتاب"]){display:none}
+.reader-bootstrap-preview .seo-page>nav{display:none}
+.reader-bootstrap-loading{box-sizing:border-box;max-width:1000px;margin:80px auto 24px;min-height:65vh;padding:clamp(24px,5vw,64px);border:1px solid var(--border-default,#e6e1d6);border-radius:18px;background:var(--surface-card,#fffdf8);color:var(--ink-default,#292720);font:18px/1.8 var(--font-ui,Tahoma),sans-serif;text-align:center;direction:rtl}
+.reader-bootstrap-loading p{margin:0 0 32px}.reader-bootstrap-loading span{display:block;height:12px;margin:20px auto;border-radius:8px;background:var(--border-default,#e6e1d6);max-width:85%}.reader-bootstrap-loading span:first-of-type{max-width:40%}
+@media(max-width:600px){.seo-page{margin:12px;border-radius:16px}}
+.app-boot-pending #app:has(>.seo-page){position:relative;min-height:70vh}
+.app-boot-pending #app>.seo-page{visibility:hidden}
+@media (scripting: enabled){#app>.seo-page{visibility:hidden}}
+</style><meta name="description" content="دولة الإسلام في الأندلس — المؤلف: محمد عبد الله عنان. القسم: التاريخ. اقرأ الكتاب كاملًا وتصفح فهرس محتوياته في الخِزانة."><meta property="og:title" content="دولة الإسلام في الأندلس - محمد عبد الله عنان | الخزانة"><meta property="og:description" content="دولة الإسلام في الأندلس — المؤلف: محمد عبد الله عنان. القسم: التاريخ. اقرأ الكتاب كاملًا وتصفح فهرس محتوياته في الخِزانة."><meta property="og:site_name" content="الخزانة"><meta property="og:type" content="book"><meta property="og:url" content="https://khzanah.com/books/1009"><meta name="twitter:title" content="دولة الإسلام في الأندلس - محمد عبد الله عنان | الخزانة"><meta name="twitter:description" content="دولة الإسلام في الأندلس — المؤلف: محمد عبد الله عنان. القسم: التاريخ. اقرأ الكتاب كاملًا وتصفح فهرس محتوياته في الخِزانة."><meta property="og:image" content="https://khzanah.com/brand-logo-color.webp"><meta property="og:image:alt" content="شعار الخزانة"><meta name="twitter:card" content="summary"><meta name="twitter:image" content="https://khzanah.com/brand-logo-color.webp"><meta name="twitter:image:alt" content="شعار الخزانة"><link rel="canonical" href="https://khzanah.com/books/1009/text/ar/107"><meta name="robots" content="index,follow"><style data-kh-public-text-display>.reader-bootstrap-loading{display:none!important}.reader-seo-fallback{display:block!important}.app-boot-pending #app>.seo-page{visibility:visible}</style><link rel="stylesheet" href="/assets/header-and-siyar-direction.97c18a90efa9e531.css"><style data-siyar-client-route-style>@media(max-width:560px){.person-page .person-books [data-author-works-title]{font-size:.82rem;padding-inline:.28em}.person-page .person-books .author-works-tools>.book-material-filter{padding-inline:0 .55rem!important;font-size:.68rem}}.person-page .person-books [data-author-works-count]{position:absolute!important;inline-size:1px!important;block-size:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip-path:inset(50%);white-space:nowrap;border:0!important}.person-page .person-books h2>.author-works-tools{display:contents}.person-page .person-books .author-works-tools>.book-material-filter,.person-page .person-books .author-works-tools>.collection-download{margin:0!important;grid-row:1}.person-page .person-books .author-works-tools>.book-material-filter{grid-column:1;justify-self:start;min-inline-size:0!important;max-inline-size:100%;font-size:clamp(.7rem,2.8vw,.95rem)}.person-page .person-books .author-works-tools>.collection-download{grid-column:3;justify-self:end}html:root body .person-page .person-books h2:has(>.author-works-heading){display:grid!important;grid-template-columns:minmax(0,1fr) max-content minmax(0,1fr);align-items:center;gap:clamp(.25rem,1vw,.65rem)}.person-page .person-books h2>.author-works-heading{display:flex;justify-content:center;grid-column:2;grid-row:1;min-inline-size:0}.person-page .person-books [data-author-works-title]{display:inline-block;max-inline-size:100%;padding:.22em .65em;border:1px solid var(--siyar-line,#ae853e);border-radius:.62em;background:var(--siyar-edge,#dcc592);color:#291d0c;text-align:center}.person-page .person-books .author-book-list{box-sizing:border-box;padding:.375rem}html:root body .person-page:has(iframe[data-siyar-first-paint])>.person-hero{display:contents!important}html:root body .person-page:has(iframe[data-siyar-first-paint])>.person-hero>.person-hero__aside:not(:has(button:not([hidden]),a[href])){display:none!important}html:root body :is(.app-main__inner,.page-content):has(.person-page iframe[data-siyar-first-paint]){padding-block-start:0!important}html:root body .person-page:has(iframe[data-siyar-first-paint]){margin-block-start:0!important;padding-block-start:0!important}html:root body .person-page__body:has(>iframe[data-siyar-first-paint]){margin-block-start:0!important;padding-block-start:0!important}html:root body .person-page__body:has(>iframe[data-siyar-first-paint])>iframe[data-siyar-first-paint]{margin-block-start:1lh!important}.siyar-theme-profile>.person-page__body:has(>iframe[data-siyar-first-paint]){position:relative}.siyar-theme-profile>.person-page__body>.siyar-early-share{position:absolute!important;inset:calc(var(--siyar-profile-card-offset,0px) + .75rem) auto auto .75rem!important;transform:none!important;z-index:2;margin:0}.siyar-theme-profile>.person-page__body:not([data-siyar-share-positioned])>.siyar-early-share{visibility:hidden}html[data-app-theme] .person-page{--siyar-card:#fffaf0;--siyar-ink:#2d3526;--siyar-line:#ae853e;--siyar-edge:#dcc592;--siyar-book-surface:#f1e7ce}
+html[data-app-theme] .person-page .person-books{--siyar-works-surface:#fffaf0;--siyar-works-ink:#2d3526;--siyar-works-border:#ae853e;--siyar-works-outline:#dcc592;--siyar-works-chip:#e9dfc5}
+html[data-app-theme="dark"] .person-page{--siyar-card:#142620;--siyar-ink:#fff0c7;--siyar-line:#b99243;--siyar-edge:#e3c679;--siyar-book-surface:#253128}
+html[data-app-theme="dark"] .person-page .person-books{--siyar-works-surface:#142620;--siyar-works-ink:#fff0c7;--siyar-works-border:#b99243;--siyar-works-outline:#e3c679;--siyar-works-chip:#253128}
+.person-page:has(iframe[data-siyar-first-document]),.siyar-embedded-ready .person-page__body{position:relative}
+.person-page:has(iframe[data-siyar-first-document])>.person-hero>.person-hero__aside,.siyar-embedded-ready .siyar-embedded-actions{position:absolute;inset-block-start:1rem;inset-inline-start:auto;inset-inline-end:1rem;z-index:2;margin:0;display:flex;flex-direction:column;gap:.35rem;align-items:center;justify-content:flex-start}
+.person-page:has(iframe[data-siyar-first-document])>.person-hero>.person-hero__aside>.person-hero__actions,.siyar-embedded-ready .siyar-embedded-actions :is(.person-share,.person-edit){position:static;inset:auto;margin:0}
+.person-page:has(iframe[data-siyar-first-document])>.person-hero>.person-hero__aside>.person-hero__actions{display:flex;flex-direction:column;gap:.35rem}
+.siyar-embedded-ready .siyar-embedded-portrait{inset-inline-end:4.35rem;inset-block-start:1rem}
+.person-page:has(iframe[data-siyar-first-document])>.person-hero>.person-hero__aside>.person-hero__portrait{position:absolute;inset-inline-end:3.35rem;inset-block-start:0;width:4.5rem;margin:0}
+.person-page:has(iframe[data-siyar-first-document]) .person-books,.siyar-embedded-ready .person-page__body>.siyar-author-books{background:var(--siyar-card,#fffaf0);color:var(--siyar-ink,#2d3526);border:1px solid var(--siyar-line,#ae853e);outline:1px solid var(--siyar-edge,#dcc592);outline-offset:-5px;border-radius:1.25rem}
+.person-page:has(iframe[data-siyar-first-document]) .person-books h2,.siyar-embedded-ready .siyar-author-books h2{color:var(--siyar-ink,#2d3526)}
+@media(prefers-color-scheme:dark){.person-page{--siyar-card:#142620;--siyar-ink:#fff0c7;--siyar-line:#b99243;--siyar-edge:#e3c679}}
+
+.person-page:has(iframe[data-siyar-first-document])>.person-hero>.person-hero__aside,.siyar-embedded-ready .siyar-embedded-actions{inset-block-start:calc(var(--siyar-profile-card-offset,0px) + 1rem)}
+.person-page .siyar-early-share{inset-block-start:calc(var(--siyar-profile-card-offset,0px) + 1rem)}
+:is(.person-page .person-page__body, .native-siyar-profile--ready) .person-books {
+  --siyar-works-surface: #fffaf0;
+  --siyar-works-ink: #2d3526;
+  --siyar-works-border: #ae853e;
+  --siyar-works-outline: #dcc592;
+  --siyar-works-chip: #e9dfc5;
+  background-color: var(--siyar-works-surface) !important;
+  color: var(--siyar-works-ink);
+  border-color: var(--siyar-works-border) !important;
+  outline: 1px solid var(--siyar-works-outline);
+  outline-offset: -5px;
+}
+@media (prefers-color-scheme: dark) {
+  :is(.person-page .person-page__body, .native-siyar-profile--ready) .person-books {
+    --siyar-works-surface: #142620;
+    --siyar-works-ink: #fff0c7;
+    --siyar-works-border: #b99243;
+    --siyar-works-outline: #e3c679;
+    --siyar-works-chip: #253128;
+  }
+}
+:is(.person-page .person-page__body, .native-siyar-profile--ready) .person-books :is(.library-card, .home-new-card) {
+  background-color: var(--siyar-works-surface) !important;
+}
+:is(.person-page .person-page__body, .native-siyar-profile--ready) .person-books :is(h2, .library-card__body, .library-card__body a, .home-new-card__body, .home-new-card__body a, .siyar-book-subject) {
+  color: var(--siyar-works-ink);
+}
+:is(.person-page .person-page__body, .native-siyar-profile--ready) .person-books :is(.person-work, .book-material-filter, .author-books__order, .collection-download) {
+  background-color: var(--siyar-works-chip);
+  color: var(--siyar-works-ink);
+  border-color: var(--siyar-works-border);
+}
+:is(.person-page .person-page__body, .native-siyar-profile--ready) .person-books .person-work a {
+  color: inherit;
+}
+.person-page .person-books>h2{--siyar-works-tool-height:2rem} .person-page .person-books [data-author-works-title], .person-page .person-books .author-works-tools>:is(.book-material-filter,.collection-download){  box-sizing:border-box;block-size:var(--siyar-works-tool-height)!important;  min-block-size:0!important;padding-block:0!important } .person-page .person-books [data-author-works-title]{display:inline-grid;align-items:center} @media(max-width:560px){.person-page .person-books>h2{--siyar-works-tool-height:1.75rem}}.person-page .person-books [data-author-works-title]{block-size:calc(var(--siyar-works-tool-height) + 6px)!important;font-weight:700}.person-page .person-books .author-works-tools>.collection-download{inline-size:var(--siyar-works-tool-height)!important;min-inline-size:0!important;padding-inline:0!important}.person-page .person-books .author-works-tools>.collection-download svg{inline-size:1rem;block-size:1rem}
+.person-page .person-books .author-works-tools>.book-material-filter{justify-self:start;inline-size:min(100%,8rem);margin-inline:0!important}
+.person-page .person-books .author-works-tools:dir(ltr)>.book-material-filter{grid-column:3;justify-self:end}
+.person-page .person-books .author-works-tools:dir(ltr)>.collection-download{grid-column:1;justify-self:start}
+html[data-app-theme] .person-page .person-books{--siyar-works-surface:var(--siyar-card)}
+.person-page .person-books [data-author-works-title]{background-image:linear-gradient(105deg,transparent 35%,rgb(255 255 255 / .55) 50%,transparent 65%);background-size:240% 100%;background-repeat:no-repeat;animation:siyar-works-shine 2.8s ease-in-out infinite}
+@keyframes siyar-works-shine{0%,16%{background-position:130% 0}70%,100%{background-position:-100% 0}}
+@media(prefers-reduced-motion:reduce){.person-page .person-books [data-author-works-title]{animation:none;background-image:none}}
+
+@media(max-width:560px){
+html:root body .person-page>.person-page__body:has(>iframe[data-siyar-first-paint])>.siyar-early-share{
+ position:absolute!important;inset:var(--siyar-profile-share-center) auto auto .75rem!important;
+ transform:translateY(-50%)!important;inline-size:2rem;min-inline-size:0;block-size:2rem;
+ min-block-size:0;padding:0;border-radius:.65rem;
+}
+html:root body .person-page>.person-page__body:has(>iframe[data-siyar-first-paint]):not([data-siyar-share-centered])>.siyar-early-share{
+ visibility:hidden!important;
+}
+.person-page .person-books .author-works-tools>.book-material-filter{
+ inline-size:min(100%,6rem)!important;padding-inline:0 .3rem!important;
+ font-size:clamp(.6rem,2.8vw,.72rem);
+}
+}
+html:root[dir=ltr] body .person-page>.person-page__body:has(>iframe[data-siyar-first-paint])>.siyar-early-share{left:auto!important;right:max(.75rem,calc(var(--siyar-profile-card-right,var(--siyar-profile-card-left,0px)) + .45rem))!important;}html:root[dir=ltr] body .person-page>.person-page__body:has(>iframe[data-siyar-first-document]):not([data-siyar-share-ltr-ready])>.siyar-early-share{visibility:hidden!important}
+.person-page>.person-page__body:has(>iframe[data-siyar-first-paint])>.siyar-early-share{
+ display:none!important
+}
+.siyar-theme-profile[aria-busy=true]>.person-page__body>.siyar-early-share{visibility:hidden!important}.siyar-theme-profile>.person-page__body{display:grid;grid-template-columns:minmax(0,1fr);align-items:start}.siyar-theme-profile>.person-page__body>iframe[data-siyar-first-paint]{order:-2;grid-column:1/-1}.siyar-theme-profile>.person-page__body>.person-books{order:2;grid-column:1/-1}html[dir=ltr] .siyar-theme-profile>.person-page__body:not([data-siyar-share-ltr-ready])>.siyar-early-share{visibility:hidden!important}html[dir=ltr] .siyar-theme-profile>.person-page__body[data-siyar-share-ltr-ready]>.siyar-early-share{left:auto!important;right:max(.75rem,calc(var(--siyar-profile-card-right) + .45rem))!important}</style></head>
+  <body>
+    <div id="app"><div class="reader-bootstrap-loading" role="status" aria-live="polite"><p>جارٍ فتح الكتاب…</p><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span></div><div class="reader-seo-fallback"><main id="main-content" class="seo-page"><article dir="auto"><h1 lang="ar">دولة الإسلام في الأندلس — 107 | الخزانة</h1><p>محمد عبد الله عنان</p><nav><a href="/books/1009?pageIndex=1050">فتح الكتاب</a> · <a href="/books/1009/text/ar">فهرس النص</a> · <a rel="prev" href="/books/1009/text/ar/106">السابق</a> · <a rel="next" href="/books/1009/text/ar/108">التالي</a></nav><div lang="ar" dir="auto"><p style="white-space:pre-wrap">ألفي وخمسمائة فارس. وبعث سير بن أبى بكر لقتال القشتاليين حملة من عشرة آلاف فارس، بقيادة ابراهيم بن إسحاق اللمتوني، وهي حملة تقدرها الرواية النصرانية بخمسة عشر ألفاً. والتقى القشتاليون والمرابطون على مقربة من حصن المدور، وفي رواية أخرى أن اللقاء كان في بلمة من أحواز إشبيلية (١)، ونشبت بينهما معركة عنيفة، قتلت فيها جموع كبيرة من الفريقين، وانتهت بنصر المرابطين وارتداد القشتاليين، وقد أثخن قائدهم ألبار هانيس جراحاً (٢)، وانهار بذلك آخر أمل كان يعلقه ابن عباد على معاونة حلفائه القشتاليين.
+واستمر حصار المرابطين لإشبيلية زهاء أربعة أشهر، ودافع المعتمد وجنده عن حاضرتهم أشد دفاع، وصمدت المدينة لهجمات المرابطين ومحاولاتهم، حتى أنه ينسب لقائدهم سير بن أبى بكر أنه قال &quot; لو أني أقصد مدينة الشرك لم تمتنع هذا الامتناع &quot; (٣).
+وفي خلال ذلك حاول جماعة من أهل المدينة من خصوم بني عباد، أن يضرموا الثورة داخل المدينة، حتى يضطرب أمر الدفاع، ويمهد السبيل لدخول المرابطين، ووقف المعتمد على أمرهم، ولكنه أبى أن يقوم بإعدامهم وفقاً لنصح قادته، واكتفى بمراقبتهم والتحوط لسعيهم. وأخيراً استطاع المرابطون بمداخلة بعض أولئك الخونة، أن يحدثوا ثلمة في السور، عند باب الفرج على مقربة من النهر (يوم ٥ رجب). ووقف المعتمد على الخبر فبادر لتوه في ثلة من فرسانه، لرد الداخلين من جند العدو، وهو دون درع أو عدة، وليس عليه سوى قميص يشف عن بدنه، وتلقى المعتمد خلال المعركة التي نشبت طعنة تحت إبطه من فارس مرابطي، فوثب المعتمد يطاعنه فشقه بسيفه، ومزقت تلك الثلة من المرابطين، وأصلحت الثلمة على الأثر. بيد أنه حدث في عصر ذلك اليوم ذاته، أن تمكن بعض المرابطين من الوصول إلى أسطول إشبيلية الراسي في الوادي الكبير، وأضرموا النار فيه، فهلكت معظم سفنه، وأدرك الناس عندئذ أن خطط الدفاع عن المدينة، أخذت في الانهيار، وسرى بينهم الرعب، وبادر كثيرون إلى الفرار، بعضهم عن طريق النهر، والبعض الآخر بالترامي</p><p style="white-space:pre-wrap">(١) ابن الخطيب في أعمال الأعلام ص ١٦٣.
+(٢) راجع روض القرطاس ص ١٠٠ و ١٠١. وكذلك:  R.M.Pidal: ibid ; p. ٤٠٧ &amp;amp; ٤٠٨
+(٣)  كتاب التبيان ص ١٧٠.</p><p style="white-space:pre-wrap">من شرفات الأسوار، أو الالتجاء إلى القنوات والمغائر، وسيطرت الفوضى على المدينة، وبدت طوالع النهاية منذرة مروعة.
+وفي خلال ذلك كان سير بن أبي بكر، يحشد قواته وينظم الضربة الأخيرة.
+ووقعت الضربة الحاسمة في يوم الأحد الثاني والعشرين من رجب سنة ٤٨٤ هـ (٧ سبتمبر سنة ١٠٩١ م) (١)، حيث هاجم المرابطون إشبيلية بشدة. واقتحموها من ناحية الوادي الكبير، وانقضوا عليها كالسيل الجارف، يمعنون فيها سفكاً وتخريباً. ونشبت بينهم وبين المدافعين عن المدينة معارك محلية عنيفة، وهجمت فرقة من المرابطين على القصر الملكي، فاستقبلهم المعتمد على باب قصره في ثلة من فرسانه وخاصته، يدافع عن نفسه وملكه حتى اللحظة الأخيرة، أشد دفاع وأروعه، ولكن هذه البسالة النادرة لم تغن شيئاً، وانتهى المرابطون بالاستيلاء على المدينة، وعلى القصور الملكية، وأسروا المعتمد وآله، وقتلوا ابنه مالكاً الملقب بفخر الدولة بين يديه، ونهبوا قصوره - على قول المؤرخ &quot; نهباً قبيحاً &quot; - واحتووا على سائر ذخائره وأمواله، وساد القتل والعيث والنهب في المدينة الغنية التالدة. وكانت محنة مروعة.
+وأصدر سير بن أبى بكر أماناً للمعتمد &quot; في النفس والأهل والولد &quot; (٢)
+ولكنه أرغمه على مخاطبة ولديه يزيد الراضي وأبى بكر المعتد، ينصحهما بالخضوع والتسليم، وكان الأول حسبما تقدم ممتنعاً برندة، والثاني ممتنعاً بميرتلة (أو مارتلة) في جنوبي البرتغال. وكانت رندة بالأخص ما تزال صعبة المنال، نظراً لحصانتها الفائقة، وقد يطول صمودها. وانضمت &quot; السيدة الكبرى &quot; أعني اعتماد الرميكية أم الأميرين إلى زوجها المعتمد، في حثهما على التسليم واستعطافهما رحمة بوالديهما. فأذعن الأميران للرجاء. فأما يزيد الراضي المدافع عن رندة، فقد قبل التسليم بعد أن قطع له جرور القائد المرابطي عهده</p><p style="white-space:pre-wrap">(١) راجع كتاب التبيان ص ١٧٠، وهي رواية معاصرة حيث يضع هذا التاريخ لسقوط إشبيلية. ويوافقه في ذلك ابن أبي زرع (روض القرطاس ص ١٠١). ولكن عبد الواحد المراكشي يضع لذلك يوم الأحد ٢١ رجب ٤٨٤ هـ (المعجب ص ٧٦). ويقول ابن الخطيب إن سقوط إشبيلية كان في يوم الأحد ٢٠ رجب سنة ٤٨٤ هـ (أعمال الأعلام ص ١٦٤). ومن المحقق أن الرواية الأولى هي الراجحة؛ وتوافقها التواريخ النصرانية، وهي تضع لذلك يوم ٧ سبتمبر الموافق للتاريخ الهجري.
+(٢) روض القرطاس ص ١٠١.</p><p style="white-space:pre-wrap">بالأمان، بيد أنه ما كادت تفتح أبواب المدينة، ويدخلها المرابطون، حتى أمر جرور بالقبض على الراضي وإعدامه، وانتهاب أمواله، ناكثاً بذلك بعهده أشنع نكث، وأمر بقتل كل من ظفر به من الأحرار والجند المدافعين (رمضان سنة ٤٨٤ هـ). وأما ميرتلة، فقد أبقى المرابطون على حياة المعتد، وقنعوا بنهب أمواله (١). وتم للمرابطين بذلك الاستيلاء على سائر قواعد مملكة إشبيلية.
+وكان يزيد الراضي، ويكنى أبا خالد، أنبه أبناء المعتمد في ميدان الشعر والأدب، وكان شاعر بني عباد بعد أبيه، وقرينه في نظم القريض الفائق. وكان فوق ذلك عالماً أديباً، حافظاً للشريعة، خبيراً بأنساب العرب ولغاتها. ومن شعره قوله:
+يحل زمان المرء ما هو عاقد ... ويسهر في إهلاكه وهو راقد
+ويغرَى بأهل الفضل حتى كأنهم ... جناةُ ذنوبٍ وهو للكل حاقد
+سينهدُّ مبنيٌ ويقفر عامرٌ ... ويصفر مملوء، ويخمد واقد
+ويفترق الألاّف من بعد صحبة ... وكم شهدت مما ذكرت الفراقد (٢)
+* * *
+وهكذا سقطت مملكة بني عباد في أشهر قلائل، وخبا نجمها الذي سطع حيناً في سماء الأندلس وضاء عالياً، ولكنها سقطت أبية كريمة، في مناظر من الفروسية الرائعة تخلق بالألى شادوها. ولم تسقط قبل أن تلفظ أنفاسها الأخيرة على يد عميدها الباسل. وقد يبدو من رواية &quot; روض القرطاس &quot; أن المعتمد سلم عاصمته للمرابطين بالأمان مختاراً (٣). والحقيقة التي تجمع عليها سائر الروايات، هي أن المرابطين اقتحموا إشبيلية، كما تقدم، وأخذوها عنوة في مناظر رائعة من السفك والتخريب، وأن المعتمد بن عباد لم يدخر وسيلة في الدفاع عن نفسه وعاصمته، وأنه ظل يدافع حتى اللحظة الأخيرة، وحتى</p><p style="white-space:pre-wrap">(١) المراكشي في المعجب ص ٧٧، وكتاب التبيان ص ١٧١. ونحن نذكر أن اثنين من أبناء المعتمد هما عباد بن محمد والفتح الملقب بالمأمون قد قتلا بالتعاقب في حوادث قرطبة، وكان هؤلاء جميعاً ابناؤه من حظيته اعتماد الرميكية. وكان له منها أبناء آخرون، منهم أبو الحسين الملقب بالرشيد الذي عبر معه إلى العدوة (راجع الحلة السيراء ج ٢ ص ٦٢).
+(٢) الحلة السيراء ج ٢ ص ٧١ و ٧٤.
+(٣) روض القرطاس ص ١٠١.</p><p style="white-space:pre-wrap">اقتحم الأعداء قصره وأسروه. وقد انتهت إلينا في ذلك رواية شاهد عيان، هو أبو بكر محمد بن عيسى الداني المعروف بابن اللبانة، فهو يصف لنا في كتابه &quot; نظم السلوك في مواعظ الملوك في أخبار الدولة العبادية &quot;، مناظر سقوط إشبيلية حسبما شهدها بنفسه في قوله: &quot; إلى أن كان يوم الأحد الحادي والعشرون من رجب، فعظم الخطب في الأمر الواقع، واتسع الخرق على الراقع، ودخل البلد من جهة واديه، وأصيب حاضره بعادية باديه، بعد أن ظهر من دفاع المعتمد وبأسه، وتراميه على الموت بنفسه، ما لا مزيد عليه، ولا انتهى خلق إليه، فشنت الغارة في البلد، ولم يبق فيها على سبد لأحد ولا لبد، وخرج الناس من منازلهم يسترون عوراتهم بأناملهم، وكشفت وجوه المخدرات العذارى، ورأيت الناس سكارى وما هم بسكارى &quot; (١).
+ويصف لنا الفتح بن خاقان مؤرخ الطوائف، ومعاصرهم تقريباً، منظر الصراع الأخير بين المعتمد ومهاجميه في عبارته المسجعة فيما يلي: &quot; ولما انتشر الداخلون في البلد، وأوهنوا القوى والجلد، خرج (أي المعتمد) والموت يتسعر في ألحاظه، ويتصور من ألفاظه، وحسامه يعد بمضائه، ويتوقد عند انتضائه، فلقيهم في رحبة القصر وقد ضاق به فضاؤها، وتضعضعت من رجتهم أعضاؤها، فحمل فيهم حملة صيرتهم فرقاً، وملأتهم فرقاً، وما زال يوالي عليهم الكر المعاد، حتى أوردهم النهر، وما بهم من جواد، وأودعهم حشاه كأنهم له فؤاد، ثم انصرف وقد أيقن بانتهاء حاله وذهاب ملكه وارتحاله، وعاد إلى قصره واستمسك يومه وليلته، مانعاً لخوذته، دافعاً للذل عن عزته ... &quot; (٢).
+وأخيراً يقول لنا ابن الخطيب: &quot; وكان دخول إشبيلية على المعتمد دخول القهر والغلبة يوم الأحد لعشر بقين من رجب. وشملت الغارة، واقتحمت الدور، وخرج ابن عباد وابنه مالك للدفاع، فقتل مالك الملقب بفخر الدولة، وأرهقت ابن عباد الخيل، فدخل القصر ملقياً بيده &quot; (٣).</p><p style="white-space:pre-wrap">(١) نقله نفح الطيب ج ٢ ص ٤٥٣.
+(٢) قلائد العقيان ص ٢٢ في ترجمة المعتمد بن عباد. وقد كتب الفتح كتابه بعد سقوط إشبيلية بنحو ثلاثين عاماً.
+(٣) ابن الخطيب في الإحاطة (القاهرة ١٣١٩ هـ) ج ٢ ص ٨٢.</p><p style="white-space:pre-wrap">وهذا ما يؤيده شعر المعتمد نفسه في وصف صراعه مع أعدائه في ذلك اليوم المشهود:
+إن يسلب القوم العدا ... ملكي وتسلمني الجموع
+فالقلب بين ضلوعه ... لم تُسلم القلب الضلوع
+قد رُمْت يوم نزالهم ... ألاّ تحصنني الدروع
+وبرزت ليس سوى القميص ... عن الحشا شىء دفوع
+وبذلت نفسي كي تسـ ... ـيل إذا يسيل بها النجيع
+أجلي تأخر لم يكن ... بهواي ذلي والخضوع
+ما سرت قط إلى القتال ... وكان من أملي الرجوع
+شيم الألي أنا منهم ... والأصل تتبعه الفروع
+ثم يقول لنا الفتح، إن المعتمد لما التجأ إلى قصره، بعد سقوط حاضرته، وتفرق جيشه، وفقد كل أمل في النجاة، فكر في أن يقضي على نفسه بيده، ولكن منعه من ذلك إيمانه المتين، فاستسلم إلى هوان الأسر، وقبض عليه المرابطون وعلى سائر آله وولده ونسائه (١).
+- ٢ -
+ويجدر بنا قبل أن نتم الكلام على فتوح المرابطين لممالك الطوائف، أن نتتبع مصير المعتمد بن عباد حتى نهايته.
+إن هذه المرحلة الأخيرة من حياة المعتمد، وهي مرحلة مؤسية تنفطر لها القلوب الكريمة، تنتمي إلى الأدب أكثر من انتمائها إلى التاريخ، بما تحفل به من الآثار الشعرية الرائعة، التي نظمها المعتمد عن محنته وآلامه في المنفى. وقد شغلت هذه المرحلة على قصرها، من صحف التاريخ والأدب، فراغاً كبيراً لم تشغل مثله حياة المعتمد الملوكية كلها.</p><p style="white-space:pre-wrap">(١) راجع في سقوط إشبيلية: روض القرطاس ص ١٠٠ و ١٠١، وقلائد العقيان ص ٢١ و٢٢، وكتاب التبيان ص ١٧٠ و ١٧١، والمعجب ص ٧٦ و ٧٧، وابن خلدون ج ٦ ص ١٨٦ وأعمال الأعلام ص ١٦٣ و ١٦٤، والمقري ج ٢ ص ٤٥٣، وابن خلكان ج ٢ ص ٤٠ و ٤١، وابن الأثير ج ١٠ ص ٦٥. وراجع أيضاً:  R.M.Pidal: ibid ; p. ٤٠٧ &amp;amp; ٤٠٨،  وكذلك  Dozy: Hist.V.III.p. ١٤٤</p><p style="white-space:pre-wrap">وإنه لما يثير الدهشة حقاً ما انتهى إليه أمير المسلمين من التحول من تقدير المعتمد بن عباد، وإكباره والثناء البالغ على شجاعته ونجدته ومروءته، في كتبه الرسمية بالفتح، إلى المبالغة في خصومته، والعمل على سحقه، ومعاملته بأقصى ما يعامل به عدو. ويقال في ذلك، إنه فضلا عن البواعث السياسية والعسكرية، فقد لعبت السعاية والوشاية في علائق الرجلين دوراً لا يحمد، وأثارت في قلب يوسف أمرّ ضروب السخط والبغض ضد المعتمد.
+لم يكن سقوط إشبيلية، وسقوط المعتمد وآله أسرى في أيدي الظافرين خاتمة المحنة، بل كان بداية محنة أفظع وأبلغ إيلاماً للنفس، هي محنة الاعتقال والأغلال والذل والمنفى المروع. وكان أمير المسلمين قد قرر مصير بني عباد، كما قرر مصير عبد الله وأخيه تميم صاحبي غرناطة ومالقة، وقد قتل المرابطون من أبناء المعتمد أربعة، هم الفتح المأمون، ويزيد الراضي، والمعتد بالله، ومالك، ولكنهم أبقوا على حياة المعتمد، وذلك فيما يبدو بإشارة أمير المسلمين ذاته، وربما كانت لدى الظافر في الإبقاء على حياته بواعث غير الرأفة به، فما كان المعتمد بن عباد من أولئك الذين يتهيبون الموت أو يخشونه، بل لقد كان يطلبه ويسعى إليه، حسبما رأينا. وربما أراد عاهل المرابطين بذلك، أن يتجرع المعتمد كأس الذلة إلى نهايتها، وأن يمرغ في التراب، ذلك الذي كان يعتبره قطب الفتنة في الأندلس، وحليف النصارى الخانع، المذنب في حق دينه ووطنه. وأن يذيقه من العذاب المعنوي أروع ألوانه.
+وهكذا انتزع المعتمد بن عباد وآله من قصر إشبيلية المنيف، وأخذوا جميعاً إلى السفن التي أعدت لنقلهم إلى المنفى، وسارت السفن من إشبيلية في نهر الوادي الكبير في طريقها إلى العُدوة، في مناظر تذيب القلب حزناً وأسى، وضجت جموع الشعب الغفيرة التي احتشدت على ضفتي النهر لوداع المعتمد بالبكاء والنواح حينما شهدت سيدها وراعيها بالأمس تحيق به وجميع آله، أغلال الاعتقال والذلة، ويغادر موطن سلطانه وعزه إلى مصيره المجهول. وفي ذلك يقول شاعر المعتمد أبو بكر بن اللبانة، وقد كان من شهود ذلك اليوم من قصيدة طويلة:
+نسيت إلاّ غداة النهر كونهم ... في المنشآت كأموات بألحاد
+والناس قد ملأوا العبرين واعتبروا ... من لؤلؤ طافيات فوق أزباد</p><p style="white-space:pre-wrap">حط القناع فلم تستر مخدرة ... ومزقت أوجه تمزيق أبراد
+حان الوداع فضجت كل صارخة ... وصارخ من مفداة ومن فادى
+سارت سفائنهم والنوح يتبعها ... كأنها إبل يحدو بها الحادي
+كم سال في الماء من دمع وكم حملت ... تلك القطائع من قطعات أكباد (١)
+وأنزل المعتمد وآله بطنجة، واعتقلوا فيها أياماً. وهنالك زاره الحصري الضرير الشاعر، وألحف في طلب الصلة، ورفع إليه أبياتاً مدحه فيها ولم يراع في ذلك حرج الموقف. وأبت على المعتمد أريحيته الملوكية أن يرده، فبعث إليه بستة وثلاثين مثقالا، وشعراً يعتذر فيه عن ضآلة الهبة، فكانت آخر صلاته الملوكية. ثم أخذوا بعد ذلك إلى مكناسة حيث التقوا بعبد الله بن بلقين وأخيه تميم، وكانا ينتظران أمر السفر إلى مقرهما الأخير (٢)، وهنالك قضيا بضعة أشهر، قبل أن يرسلوا إلى مقرهم النهائي.
+وأخيراً صدر الأمر بتسييرهم جميعاً إلى أغمات، وهي مدينة صغيرة حصينة تقع على قيد نحو أربعين كيلومتراً من جنوب شرقي مراكش، على مقربة من جبال الأطلس، التي تظلل آكامها الثلوج. وقد كانت حسبما نذكر عاصمة المرابطيين الأولى. وحل المعتمد وآله في أغمات في أواخر منة ٤٨٤ هـ أو أوائل سنة ٤٨٥ هـ. وبينما أنزل عبد الله بن بلقين وأسرته داراً حسنة وعوملوا برفق ورعاية، إذ زج المعتمد وآله إلى قلعة أغمات المنيعة. وهنالك قضى المعتمد بضعة أعوام في أغلال الأسر، يتجرع غصص المهانة والذلة، ويلقى عذاب الشهيد المُعَنى. ولم يكن مقام المعتمد بأغمات معتقلا عادياً، بل كان سجناً شنيعاً بكل معاني الكلمة، ضيق فيه على المعتمد وآله أشد التضييق، ولم يكن يطلق لهم ما يكفيهم من النفقة، فكان المعتمد، وزوجه اعتماد الرميكية التي كانت تسطع في الأندلس بجمالها وخلالها البارعة، وأبناؤه الأمراء وبناته الأقمار، يرتدون الثياب الخشنة (٣). وكان بنات المعتمد يشتغلن بالغزل ليعلن والدهن وأسرتهن.</p><p style="white-space:pre-wrap">(١) راجع هذه القصيدة في قلائد العقيان ص ٢٣، ونفح الطيب ج ٢ ص ٤٥٢ و ٤٥٣، والمعجب ص ٧٩ و ٨٠.
+(٢) كتاب التبيان ص ١٧١.
+(٣) كان للمعتمد بن عباد عدد كبير من الولد بنين وبنات. ومن أولاده الذين تذكرهم الرواية: الرشيد والمأمون والراضي والمعتد وعبد الله ومالك وأبو هاشم وعبد الجبار وغيرهم ممن لم تصلنا أسماؤهم. أما بناته فلم تذكر لنا الرواية شيئاً عن عددهن وأسمائهن سوى بثينة، فقد ذكرها لنا المقري بين شاعرات الأندلس (نفح الطيب ج ٢ ص ٤٨٩).</p><p style="white-space:pre-wrap">وهنالك في شعر المعتمد ما يدل على أنه كان مصفداً في قدميه بالأغلال، على الأقل في أواخر أيام أسره. ولم تكن هذه المعاملة الشنيعة لأعظم ملوك الطوائف عفواً، بل كانت مقصودة، بلا ريب، وكانت قسوة لا مبرر لها من الظافر، ولم تكن تتفق في شىء مع ما أثر عن يوسف بن تاشفين، من الفروسية والخلال الحسنة. وسنرى فيما بعد كيف يفسر هذا الموقف من جانب أمير المسلمين وكيف تلتمس له الأعذار.
+واشتدت وطأة الأسر على اعتماد زوجة المعتمد، ولم تقو طويلا على مغالبة المحنة، فذوت نضارتها بسرعة ثم توفيت، فدفنت في ظاهر أغمات على مقربة من معتقل زوجها وأولادها، فحزن المعتمد لوفاتها أيما حزن، واشتد به الضنى والأسى.
+وقد سبق أن أشرنا إلى ما كانت تتمتع به اعتماد الرميكية أيام مجدها وعزها في بلاط إشبيلية من منزلة عالية، وأشرنا إلى صفاتها اللامعة من الجمال والسحر والشاعرية، والمشاطرة في مجالس الشعر والأدب. على أن هذه الصفات الممتازة التي كانت تتمتع بها الرميكية، وهذه الحياة السافرة اللامعة في أعظم بلاط لملوك الطوائف، كانت من جهة أخرى مدعاة للطعن في تصرفها وأخلاقها.
+فمثلا ينقل إلينا التيجاني الأندلسي عن الحجاري في حق الرميكية ما يأتي: &quot; وهي التي ورطت المعتمد فيما ورطته من الخلاعة والاستهتار والمجاهرة، حتى كتب أهل إشبيلية عليه بذلك، وبتعطيل صلوات الجمع، عقوداً، ورفعوها إلى أمير المسلمين، فكان من أمره معه ما كان، وسجن المعتمد بأغمات، وسجنت الرميكية معه، فماتت هنالك قبله &quot; (١).</p><p style="white-space:pre-wrap">(١) نقلنا هذه الفقرة عن المخطرط رقم ٥٦٢ الغزيري المحفوظ بمكتبة الإسكوريال والمسمى &quot; تحفة العروس &quot; لأبى عبد الله التيجاني الأندلسي المالكي (لوحة ٢٠٠). ويقدم إلينا التيجاني بهذه المناسبة ملخصاً لقصة بثينة ابنة المعتمد والرميكية، فيقول لنا إن بثينة هذه كانت مثل أمها في الجمال والذكاء ونظم الشعر. ولما سقطت إشبيلية، ونهبت قصور المعتمد، كانت ابنته ضمن السبايا، ولم يعثر لها على خبر، إلى أن كتبت إليهما بأغمات شعراً تقص فيه ما حدث لها، وهو أنها وقعت في يد تاجر اشتراها على أنها سرية، فامتنعت عليه، وعرفته بحقيقة أمرها، وطلبت إليه أن يتزوجها زواجاً شرعياً، وكتبت إلى والديها بأغمات الشعر المشهور المتداول، ترجو فيه منهما الموافقة على زواجها منه. فسر المعتمد والرميكية بوجودها على قيد الحياة، وكتبا إليها، بالموافقة على رغبتها. (المخطوط السالف الذكر لوحة ٢٠١). وراجع نفح الطيب ج ٢ ص ٤٨٩ و ٤٩٠.</p><p style="white-space:pre-wrap">وأذكت المحنة شاعرية المعتمد، وكان القريض عندئذ عزاءه وغذاءه الروحي، فصدرت عنه في معتقله طائفة كبيرة من القصائد المؤسية، وكلها تلهف على سابق مجده، وبكاء على ماضيه، ورثاء لمحنته، فمن ذلك قوله:
+أنباء أسرك قد طبقن آفاقا ... بل قد عممن جهات الأرض إطلاقا
+سارت من الغرب لا تطوى لها قدم ... حتى أتت شرقها تنعاك إشراقا
+فأحرق الفجع أكباداً وأفئدة ... وأغرق الدمع آماقاً وأحداقا
+قد ضاق صدر المعالي إذ نعيت لها ... وقيل إن عليك القيد قد ضاقا
+وقوله:
+غريب بأرض المغربين أسير ... سيبكي عليه منبر وسرير
+وتندبه البيض الصوارم والقنا ... وينهل دمع بينهن غزير
+مضى زمن والملك مستأنس به ... وأصبح منه اليوم وهو نفور
+برأي من الدهر المضلل فاسد ... متى صلحت للمصلحين دهور
+أذل بني ماء السماء زمانهم ... وذل بني ماء السماء كبير
+فياليت شعري هل أبيتن ليلة ... أمامي وخلفي روضة وغدير
+بمنيته الزيتون مورثة العلا ... يغني حمام أو تدن طيور
+بزاهرها (١) السامي الذري جاده الحيـ ... ـا تشير الثريا نحونا ونشير
+ويلحظنا الزاهي (١) وسعد سعوده ... غفورين والصب المحب غيور
+تراه عسيراً أو يسيراً مناله ... ألا كل ما شاء الإله يسير
+وقوله في أول عيد له بأغمات، وقد أبكاه منظر أولاده وبناته:
+فيما مضى كنت بالأعياد مسرورا ... فساءك العيد في أغمات مأسورا
+ترى بناتك في الأطمار جائعة ... يغزلن للناس ما يملكن قطميرا
+برزن نحوك للتسليم خاشعة ... أبصارهن حسيرات مكاسيرا
+يطأن في الطين والأقدام حافية ... كأنها لم تطأ مسكاً وكافورا
+أفطرت في العيد لا عادت إساءته ... فكان فطرك للأكباد تفطيرا
+قد كان دهرك أن تأمره ممتثلا ... فردك الدهر منهياً ومأمورا
+من بات بعدك في ملك يسر به ... فإنما بات بالأحلام مغرورا</p><p style="white-space:pre-wrap">(١) الزاهر والزاهي من قصور بني عباد بإشبيلية.</p><p style="white-space:pre-wrap">وقوله وقد رأى سرباً من القطا يمر بمعتقله:
+بكيت إلى سرب القطا إذ مررن به ... سوارح لا سجن يعوق ولا كبل
+ولم تك والله المعيد حسادة ... ولكن حنيناً إن شكلي لها شكل
+فأسرع فلا شمل صديع ولا الحشى ... وجيع ولا عينان يبكيهما ثكل
+وقوله في لوم أمير المسلمين على ظلمه:
+أبى الدهر أن يقني الحياء ويندما ... وأن يمحو الذنب الذي كان قدّما
+وأن يتلقى وجه عتبى وجهه ... بعذر يغشى صفحتيه التذمما
+ستعلم بعدي من تكون سيوفه ... إلى كل صعب من مراقيك سلما
+سترجع إن حاولت دوني فتكة ... بأخجل من خد المبارز أحجما
+وأذكت مأساة بني عباد في الوقت نفسه دولة الشعر في الأندلس، ونظم أكابر شعراء العصر في رثاء دولتهم، والتوجع على أيامهم، طائفة من القصائد المؤثرة، التي ما زالت تحتفظ حتى اليوم بكل روعتها وحياتها. وكان أغزرهم في ذلك مادة، أبو بكر بن اللبانة، شاعر المعتمد المتقدم ذكره، فقد بقي على صلاته ووفائه للمعتمد، وزاره في سجنه بأغمات، ونظم في دولته وأيامه، وفي محنته وأسره، عدة من قصائده الرنانة، يضمها كتاب وضعه في تاريخ بني عباد، وأسماه: &quot; كتاب نظم السلوك في مواعظ الملوك &quot; (١).
+واستطال أسر المعتمد وسجنه حتى سنة ٤٨٨ هـ، بيد أنه استطاع في غمر المحنة والبؤس الطاحن، أن يحتفظ بكثير من جلاله السابق، فكان هذا الجلال يشع في ظلمات سجنه، كما يشع ضوء الشمس إذا أحدق به الغمام (٢). وفي أواخر أيامه صدرت أوامر أمير المسلمين بالتضييق عليه وتصفيده بالأغلال، بسبب ثورة محلية قام بها ولده عبد الجبار في بعض حصون إشبيلية، وكان ممن أفلت عند سقوطها وذلك حسبما نذكر بعد. وفي اليوم الحادي عشر من شوال سنة ٤٨٨ هـ (أواخر أكتوبر ١٠٩٥ م)، توفي المعتمد في سجنه بقلعة أغمات بعد</p><p style="white-space:pre-wrap">(١) يراجع بعض هذه القصائد في قلائد العقيان ص ٢٩ و ٣٠، وابن خلكان ج ٢ ص ٤١ وما بعدها، وفي نفح الطيب ج ٢ ص ٤٥٧ و ٤٥٨. وكذلك في الحلة السيراء ج ٢ ص ٥٩ - ٦٧.
+هذا وقد كتب ابن قاسم الشلبي مجموعاً في أخبار المعتمد ابن عباد أشار إليه ابن الأبار (الحلة ج ٢ ص ١٣٦).
+(٢) تاريخ المرابطين والموحدين لأشباخ (الطبعة الثانية) ص ٩٧.</p><nav><a href="/books/1009?pageIndex=1050">فتح الكتاب</a> · <a href="/books/1009/text/ar">فهرس النص</a> · <a rel="prev" href="/books/1009/text/ar/106">السابق</a> · <a rel="next" href="/books/1009/text/ar/108">التالي</a></nav></article></main></div><noscript><style>.reader-bootstrap-loading{display:none}.reader-seo-fallback{display:block}</style></noscript></div>
+  </body>
+</html>

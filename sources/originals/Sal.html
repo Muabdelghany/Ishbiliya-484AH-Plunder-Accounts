@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>فقه التمكين عند دولة المرابطين</title>
+  <!-- Bootstrap RTL أولاً -->
+  <link rel="stylesheet" href="/css/bootstrap.rtl.min.css">
+  <style>
+    a {
+      word-break: break-word;
+      overflow-wrap: anywhere;
+    }
+    body { 
+      font-size: 1.05em;
+      line-height: 1.25em;
+      font-family: 'Arabic Transparent', Arial, Helvetica;
+      background: #f9f9f9;
+      color: #555;
+    }
+    .gcse-search { margin-top: 0 !important; padding-top: 0 !important; }
+    .gsc-control-cse { padding: 0 !important; margin: 0 !important; }
+    .blf { color: #004080; text-decoration: none; }
+    .blf:hover { text-decoration: underline; color: #000; }
+    footer { background: #eee; text-align: center; padding: 10px; margin-top: 20px; }
+
+    @media print {
+      .print-header {
+        display: block !important;
+      }
+      header, footer, nav, .related, .btn, .no-print {
+        display: none !important;
+      }
+      main {
+        width: 100% !important;
+        box-shadow: none !important;
+      }
+    }
+    .ticker-container {
+        background-color: #f9f9f9;
+        border: 1px solid #ccc;
+        overflow: hidden;
+        white-space: nowrap;
+        direction: rtl;
+        padding: 10px;
+        margin-bottom: 15px;
+        position: relative;
+    }
+
+    .ticker-content {
+        display: inline-block;
+        padding-right: 100%;
+        animation: scrollTicker 50s linear infinite;
+    }
+
+    .ticker-content:hover {
+        animation-play-state: paused;
+    }
+
+    .ticker-content a {
+        color: #336497;
+        text-decoration: none;
+        font-size: 14px;
+        margin-left: 30px;
+    }
+
+    @keyframes scrollTicker {
+        0% {
+            transform: translateX(100%);
+        }
+        100% {
+            transform: translateX(-100%);
+        }
+    }
+  </style>
+
+  <script src="/js/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+  <div class="print-header d-none">
+    <h3 style="text-align: center; margin-bottom: 30px;">
+      شبكة صيد الفوائد الإسلامية<br>
+      <small>www.saaid.org</small>
+    </h3>
+  </div>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function() {
+      const links = document.querySelectorAll(".article-body a, .article-body u, .article-body ins");
+      links.forEach(el => {
+        el.style.textDecoration = "none";
+      });
+
+      const underlines = document.querySelectorAll(".article-body u, .article-body ins");
+      underlines.forEach(el => {
+        const parent = el.parentNode;
+        while (el.firstChild) parent.insertBefore(el.firstChild, el);
+        parent.removeChild(el);
+      });
+    });
+  </script>
+
+  <header>
+
+<!-- ✅ روابط مصورة - لأجهزة سطح المكتب فقط -->
+<div class="d-none d-lg-block text-center">
+  <img
+    src="/img3/IMG_0917.PNG"
+    alt="خريطة روابط صيد الفوائد"
+    usemap="#site-map"
+    style="width: 1112px; height: auto; display: block; margin: auto;"
+  >
+
+  <map name="site-map">
+    <area alt="الرئيسية" href="https://saaid.org/" shape="rect" coords="760,102,940,187">
+    <area alt="المكتبة" href="https://saaid.org/book/index.php" shape="rect" coords="550,102,750,187">
+    <area alt="اتصل بنا" href="https://saaid.org/contact.php" shape="rect" coords="385,102,540,187" target="_blank">
+    <area alt="البحث" href="https://saaid.org/bahth/search.html" shape="rect" coords="185,102,370,187">
+  </map>
+</div>
+
+  <!-- ✅ قائمة الجوال فقط -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-light border-top border-bottom d-block d-lg-none">
+    <div class="container-fluid">
+      <a href="/">
+        <img class="w-100" src="https://saaid.org/img3/Banner11.jpeg" alt="Banner">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mobileMenu" aria-controls="mobileMenu" aria-expanded="false" aria-label="عرض القائمة">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mobileMenu">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="/">الرئيسية</a></li>
+          <li class="nav-item"><a class="nav-link" href="/mohamed/">اعرف نبيك</a></li>
+          <li class="nav-item"><a class="nav-link" href="/Warathah/">العلماء وطلبة العلم</a></li>
+          <li class="nav-item"><a class="nav-link" href="/afkar/">أفكار دعوية</a></li>
+          <li class="nav-item"><a class="nav-link" href="/fawaed/">فوائد وفرائد</a></li>
+          <li class="nav-item"><a class="nav-link" href="/book/">مكتبة صيد الفوائد</a></li>
+          <li class="nav-item"><a class="nav-link" href="/Anshatah/">الأنشطة الدعوية</a></li>
+          <li class="nav-item"><a class="nav-link" href="/aldawah/">زاد الداعية</a></li>
+          <li class="nav-item"><a class="nav-link" href="/alminbar/">زاد الخطيب</a></li>
+          <li class="nav-item"><a class="nav-link" href="/3rod/">العروض الدعوية</a></li>
+          <li class="nav-item"><a class="nav-link" href="/female/">للنساء فقط</a></li>
+          <li class="nav-item"><a class="nav-link" href="/daeyat/">ملتقى الداعيات</a></li>
+          <li class="nav-item"><a class="nav-link" href="/rasael/">رسائل دعوية</a></li>
+          <li class="nav-item"><a class="nav-link" href="/arabic/">مقالات</a></li>
+          <li class="nav-item"><a class="nav-link" href="/wahat/">واحة الأدب</a></li>
+          <li class="nav-item"><a class="nav-link" href="/Minute/">منوعات</a></li>
+          <li class="nav-item"><a class="nav-link" href="/mktarat/">مختارات</a></li>
+          <li class="nav-item"><a class="nav-link" href="/bahoth/">بحوث علمية</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ✅ محرك البحث يظل ظاهرًا للجميع -->
+   <!--<div class="container my-3">
+    <script async src="https://cse.google.com/cse.js?cx=4437b2c35696f4864"></script>
+  <div class="gcse-search"></div>
+  </div>-->
+</header>
+
+<div class="container-fluid mt-3" style="width: 100%;">
+  <div class="row" style="margin: 0;">
+
+    <!-- ✅ العمود الأيمن (القائمة الجانبية الرئيسية) -->
+          <!-- منطقة المحتوى الرئيسية -->
+    <main class="col-md-12 col-12">
+      <div class="content article-body p-3 bg-white shadow-sm border rounded">
+                  <nav class="mb-4">
+            <a href="/">🏠 الرئيسية</a> › <a href="index.php">📚 مكتبة صيد الفوائد</a> › <a href="hclist.php?headcat=10">📂 التراجم والأعلام</a> › <a href="list.php?cat=7">📁 السيرة والتراجم والتاريخ</a> › <span>📖 فقه التمكين عند دولة المرابطين</span>          </nav>
+        
+        
+<h3 class="card-title text-primary mb-4 text-center">فقه التمكين عند دولة المرابطين</h3>
+
+<table class="table table-bordered info-table">
+  <tr><td class="fw-bold">المؤلف:</td><td>د.علي محمد الصلابي</td></tr>
+  <tr><td class="fw-bold">تاريخ الإضافة:</td><td>21-9-1427</td></tr>
+  <tr><td class="fw-bold">عدد القراء:</td><td>29,492</td></tr>
+  </table>
+
+<h5 class="mt-4 mb-3">📥 روابط التحميل:</h5>
+<div class="d-flex flex-wrap gap-2">
+          <a href="downloadurl.php?type=zip&id=2926" class="btn btn-outline-dark">تحميل ZIP</a>
+      </div>
+
+      </div>
+
+      
+
+          </main>
+
+    
+  <footer class="text-center mt-4">
+    <img class="w-100" src="/img3/IMG_0885.PNG" alt="Footer">
+  </footer>
+
+  </div>
+</div>
+
+</body>
+</html>
